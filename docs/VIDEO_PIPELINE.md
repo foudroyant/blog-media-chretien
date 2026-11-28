@@ -49,6 +49,18 @@ Script : `scripts/generate_music.py`.
 > to a warm hopeful resolve. Restrained, emotional, spacious, no vocals, no
 > lyrics, 70 BPM, subtle analog grain.
 
+### Bibliothèque musicale
+
+Les nappes sont conservées pour être réutilisées :
+
+- copie de travail : `/srv/apps/media-chretien-video/music-library/`
+- copie versionnée : `video-assets/music/` (dans ce dépôt)
+- prompts, BPM et mood : `video-assets/music/MUSIQUES.md`
+
+Pour une nouvelle vidéo, copier la piste dans le projet, pointer l'audio
+musique vers ce fichier et régler `data-volume` autour de 0,30 sous la voix.
+Les fichiers sont déjà normalisés à −20 LUFS avec un fade de 2 s.
+
 ## 3. Projet HyperFrames
 
 Le projet vidéo type vit dans `/srv/apps/media-chretien-video`.
