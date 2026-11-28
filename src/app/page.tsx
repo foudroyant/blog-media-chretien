@@ -6,7 +6,9 @@ import { ArticleCard } from "@/app/_components/article-card";
 import { Container } from "@/app/_components/container";
 import { JsonLd } from "@/app/_components/json-ld";
 import { SectionHeading } from "@/app/_components/section-heading";
+import { VideoCard } from "@/app/_components/video-card";
 import { getAllCategories, getAllPosts, getFeaturedPosts } from "@/lib/api";
+import { getFeaturedVideo } from "@/data/videos";
 import {
   OFFICIAL_URL,
   SITE_DESCRIPTION,
@@ -38,6 +40,7 @@ export default function HomePage() {
     .filter((post) => post.slug !== featured?.slug)
     .slice(0, 6);
   const categories = getAllCategories().filter((category) => category.count > 0);
+  const featuredVideo = getFeaturedVideo();
 
   return (
     <>
@@ -183,6 +186,21 @@ export default function HomePage() {
           </div>
         </Container>
       </section>
+
+      {featuredVideo ? (
+        <section className="pb-16 sm:pb-20">
+          <Container>
+            <SectionHeading
+              eyebrow="Vidéos courtes"
+              title="Le Message en motion design"
+              description="Des extraits forts en 30 secondes, à regarder, à télécharger et à partager."
+              href="/videos/"
+              linkLabel="Toutes les vidéos"
+            />
+            <VideoCard video={featuredVideo} featured />
+          </Container>
+        </section>
+      ) : null}
 
       <section id="themes" className="scroll-mt-24 pb-16 sm:pb-20">
         <Container>

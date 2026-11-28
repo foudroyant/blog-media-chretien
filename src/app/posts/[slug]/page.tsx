@@ -12,6 +12,7 @@ import { Faq } from "@/app/_components/faq";
 import { JsonLd } from "@/app/_components/json-ld";
 import { ReadingProgress } from "@/app/_components/reading-progress";
 import { SectionHeading } from "@/app/_components/section-heading";
+import { VideoFeature } from "@/app/_components/video-feature";
 import { ShareLinks } from "@/app/_components/share-links";
 import {
   getAllPosts,
@@ -20,6 +21,7 @@ import {
   getRelatedPosts,
 } from "@/lib/api";
 import { getCategory, OFFICIAL_URL, SITE_URL } from "@/lib/constants";
+import { getVideoByArticleSlug } from "@/data/videos";
 import markdownToHtml from "@/lib/markdown";
 import {
   breadcrumbJsonLd,
@@ -65,6 +67,7 @@ export default async function PostPage(props: Params) {
   const related = getRelatedPosts(post, 3);
   const { older, newer } = getAdjacentPosts(post.slug);
   const category = getCategory(post.categorySlug);
+  const video = getVideoByArticleSlug(post.slug);
   const url = postUrl(post.slug);
 
   const breadcrumbs = [
@@ -153,6 +156,12 @@ export default async function PostPage(props: Params) {
             />
           </div>
         </div>
+
+        {video ? (
+          <div className="mx-auto max-w-5xl">
+            <VideoFeature video={video} />
+          </div>
+        ) : null}
 
         <div className="mx-auto mt-12 grid max-w-6xl gap-12 lg:grid-cols-12 lg:gap-10">
           <div className="lg:col-span-8">

@@ -2,6 +2,8 @@ import type { MetadataRoute } from "next";
 
 import { getAllCategories, getAllPosts } from "@/lib/api";
 import { SITE_URL } from "@/lib/constants";
+import { VIDEOS } from "@/data/videos";
+import { absoluteUrl } from "@/lib/seo";
 
 export const dynamic = "force-static";
 
@@ -9,6 +11,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const posts = getAllPosts();
   const categories = getAllCategories().filter((category) => category.count > 0);
   const latestDate = posts[0] ? new Date(posts[0].date) : new Date();
+  const latestVideoDate = VIDEOS[0] ? new Date(VIDEOS[0].publishedAt) : latestDate;
 
   const staticRoutes: MetadataRoute.Sitemap = [
     {
@@ -34,6 +37,21 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: latestDate,
       changeFrequency: "yearly",
       priority: 0.3,
+    },
+    {
+      url: `${SITE_URL}/videos/`,
+      lastModified: latestVideoDate,
+      changeFrequency: "weekly",
+      priority: 0.8,
+      videos: VIDEOS.map((video) => ({
+        title: video.title,
+        thumbnail_loc: absoluteUrl(video.poster),
+        description: video.description,
+        content_loc: absoluteUrl(video.src),
+        duration: video.durationSeconds,
+        publication_date: video.publishedAt,
+        family_friendly: "yes" as const,
+      })),
     },
   ];
 

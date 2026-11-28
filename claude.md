@@ -25,6 +25,9 @@ Site officiel de référence : https://www.philippekacou.org
   l'URL officielle.
 - Les titres, descriptions, mots-clés et FAQ servent au référencement et à la
   lecture ; ils ne doivent pas ajouter de doctrine.
+- Les vidéos courtes suivent la même direction artistique que le site et
+  renvoient toujours vers l'article et vers le livre du prophète Kacou
+  Philippe, disponible gratuitement sur philippekacou.org.
 
 ## Design
 

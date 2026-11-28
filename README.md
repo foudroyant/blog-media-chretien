@@ -35,16 +35,19 @@ src/app/
   categories/[category] Pages de thème
   posts/[slug]          Article
   a-propos/             Présentation du projet
+  videos/               Vidéos courtes, lazy-loadées et téléchargeables
   mentions/             Mentions & sources
   sitemap.ts            Sitemap XML
   robots.ts             robots.txt
   feed.xml/route.ts     Flux RSS
   _components/          Design system et composants
+src/data/videos.ts      Métadonnées des vidéos courtes
 src/lib/
   api.ts                Lecture et tri des articles
   seo.ts                Metadata, JSON-LD, URLs canoniques
   markdown.ts           Rendu Markdown + numérotation des extraits
   constants.ts          Configuration du site et des thèmes
+docs/VIDEO_PIPELINE.md  Chaîne de création des vidéos (voix, musique, HyperFrames)
 ```
 
 ## SEO par article
@@ -60,8 +63,23 @@ Chaque article dispose de :
 - un maillage interne vers les thèmes et les articles liés ;
 - une entrée dans le sitemap et le flux RSS.
 
-Le site expose également `WebSite`, `Organization`, `Blog` et `CollectionPage`
-en JSON-LD, ainsi qu'un `manifest`, des icônes et des métadonnées Open Graph.
+Le site expose également `WebSite`, `Organization`, `Blog`, `CollectionPage`
+et `VideoObject` en JSON-LD, ainsi qu'un `manifest`, des icônes et des
+métadonnées Open Graph.
+
+## Vidéos courtes
+
+La page `/videos/` rassemble les vidéos de promotion. Chaque vidéo :
+
+- est disponible en MP4 et en téléchargement ;
+- pointe vers l'article correspondant ;
+- renvoie au livre du prophète Kacou Philippe, gratuit sur
+  `philippekacou.org` ;
+- n'est chargée qu'au clic grâce au composant `LazyVideo` (poster en
+  `loading="lazy"`, MP4 monté seulement après interaction).
+
+La chaîne de création (voix Gemini TTS, musique Lyria, HyperFrames) est
+documentée dans [`docs/VIDEO_PIPELINE.md`](docs/VIDEO_PIPELINE.md).
 
 ## Ajouter un article
 

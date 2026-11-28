@@ -348,3 +348,78 @@ export function aboutJsonLd() {
     },
   };
 }
+
+export function videoJsonLd(video: {
+  slug: string;
+  title: string;
+  description: string;
+  poster: string;
+  src: string;
+  publishedAt: string;
+  durationSeconds: number;
+  articleSlug: string;
+  articleTitle: string;
+  keywords: string[];
+}) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    "@id": `${SITE_URL}/videos/#${video.slug}`,
+    name: video.title,
+    description: video.description,
+    thumbnailUrl: [absoluteUrl(video.poster)],
+    uploadDate: video.publishedAt,
+    duration: `PT${video.durationSeconds}S`,
+    contentUrl: absoluteUrl(video.src),
+    inLanguage: "fr-FR",
+    isPartOf: {
+      "@id": `${SITE_URL}/videos/#webpage`,
+    },
+    publisher: {
+      "@id": `${SITE_URL}/#organization`,
+    },
+    about: {
+      "@type": "Article",
+      name: video.articleTitle,
+      url: absoluteUrl(`/posts/${video.articleSlug}/`),
+    },
+    keywords: video.keywords.join(", "),
+  };
+}
+
+export function videoCollectionJsonLd(videos: Array<{
+  slug: string;
+  title: string;
+  description: string;
+  poster: string;
+  src: string;
+  publishedAt: string;
+  durationSeconds: number;
+  articleSlug: string;
+  articleTitle: string;
+  keywords: string[];
+}>) {
+  return {
+    "@context": "https://schema.org",
+    "@type": "CollectionPage",
+    "@id": `${SITE_URL}/videos/#webpage`,
+    name: "Vidéos courtes",
+    description:
+      "Des vidéos courtes en motion design pour découvrir les extraits du Message du prophète Kacou Philippe et lire les articles de Media Chrétien.",
+    url: `${SITE_URL}/videos/`,
+    inLanguage: "fr-FR",
+    isPartOf: {
+      "@id": `${SITE_URL}/#website`,
+    },
+    mainEntity: {
+      "@type": "ItemList",
+      numberOfItems: videos.length,
+      itemListElement: videos.map((video, index) => ({
+        "@type": "ListItem",
+        position: index + 1,
+        url: `${SITE_URL}/videos/#${video.slug}`,
+        name: video.title,
+      })),
+    },
+  };
+}

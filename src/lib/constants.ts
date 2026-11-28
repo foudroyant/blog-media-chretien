@@ -111,6 +111,7 @@ export function getCategory(slug: string) {
 export const NAV_LINKS = [
   { href: "/", label: "Accueil" },
   { href: "/blogs/", label: "Articles" },
+  { href: "/videos/", label: "Vidéos" },
   { href: "/#themes", label: "Thèmes" },
   { href: "/a-propos/", label: "À propos" },
 ];

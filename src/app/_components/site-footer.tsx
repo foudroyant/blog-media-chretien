@@ -57,6 +57,11 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
+                <Link href="/videos/" className="transition hover:text-forest">
+                  Vidéos courtes
+                </Link>
+              </li>
+              <li>
                 <Link href="/a-propos/" className="transition hover:text-forest">
                   À propos
                 </Link>
