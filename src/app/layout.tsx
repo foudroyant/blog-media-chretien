@@ -1,3 +1,4 @@
+import { Analytics } from "@vercel/analytics/next";
 import type { Metadata, Viewport } from "next";
 import { Fraunces, Manrope } from "next/font/google";
 
@@ -133,6 +134,7 @@ export default function RootLayout({
         <SiteHeader />
         <main id="contenu">{children}</main>
         <SiteFooter />
+        <Analytics />
       </body>
     </html>
   );
