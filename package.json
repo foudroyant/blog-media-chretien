@@ -4,7 +4,8 @@
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "generate:og": "node -e \"console.log('Les illustrations sont des composants SVG : aucune image OG à générer.')\""
   },
   "dependencies": {
     "@vercel/analytics": "^2.0.1",

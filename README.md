@@ -112,6 +112,17 @@ URL de production par défaut : `https://blog-media-chretien.vercel.app`.
 
 Pour utiliser un autre domaine, définir `NEXT_PUBLIC_SITE_URL` avant le build.
 
+### Vercel
+
+Le fichier `vercel.json` force :
+
+- la commande de build `npm run build` ;
+- le dossier de sortie `out/` ;
+- les URLs avec slash final.
+
+Le script `generate:og` est conservé comme no-op pour rester compatible avec les
+anciens réglages Vercel qui utilisaient `npm run generate:og && next build`.
+
 ## Sources
 
 Le site officiel du Message et des prédications est
