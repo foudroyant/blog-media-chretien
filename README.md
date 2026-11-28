@@ -114,15 +114,18 @@ Pour utiliser un autre domaine, définir `NEXT_PUBLIC_SITE_URL` avant le build.
 
 ### Vercel
 
-Le fichier `vercel.json` force :
+Le fichier `vercel.json` déclare le projet comme **site statique** :
 
-- la commande de build `npm run build` ;
-- les URLs avec slash final.
+- `framework: null` : Vercel ne lance pas le builder Next.js et ne cherche donc
+  pas `routes-manifest.json` ;
+- `buildCommand: "npm run build"` ;
+- `outputDirectory: "out"` ;
+- `trailingSlash: true`.
 
-Pour un export statique Next.js sur Vercel, il ne faut **pas** renseigner
-`Output Directory` : Vercel détecte automatiquement le dossier `out/`. Si ce
-champ a déjà été rempli avec `out` dans le dashboard, il faut le vider dans
-**Project Settings → Build & Development Settings**.
+Si le dashboard Vercel conserve un ancien réglage `Output Directory = out` avec
+le framework Next.js, il faut le vider dans **Project Settings → Build &
+Development Settings**, puis redéployer. En cas de doute, supprimer le projet
+Vercel et le réimporter depuis GitHub : `vercel.json` prendra le relais.
 
 Le script `generate:og` est conservé comme no-op pour rester compatible avec les
 anciens réglages Vercel qui utilisaient `npm run generate:og && next build`.
