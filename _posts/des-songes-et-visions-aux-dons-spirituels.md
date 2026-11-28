@@ -1,13 +1,39 @@
 ---
-title: "La restitution des dons spirituels"
-excerpt: "Israël consultant les prophètes, ce n’était pas la chose parfaite. Et Abraham, Isaac et Jacob n’ont pas marché à la lumière des prophètes mais à la lumière des songes et visions."
-coverImage: "/assets/blog/kacou-philippe/dons-spirituels/cover.jpg"
+title: La restitution des dons spirituels
+seoTitle: La restitution des dons spirituels | Kacou 177
+excerpt: Comment passer des songes et visions aux dons spirituels ? Un extrait de Kacou 177 sur les parlers en langues, les paroles de connaissance et les prophéties.
 date: "2026-06-04T00:00:00.000Z"
 author:
   name: Kacou Philippe
-  picture: "/assets/blog/authors/kacou-philippe.jpg"
-ogImage:
-  url: "/assets/blog/kacou-philippe/dons-spirituels/cover.jpg"
+category: Dons spirituels
+categorySlug: dons-spirituels
+scripture: Joël 2:28 ; 1 Corinthiens 12 ; Kc.177
+keywords:
+- restitution des dons spirituels
+- dons spirituels
+- songes et visions
+- parler en langues
+- Kacou 177
+- Kacou Philippe
+illustration: spirit
+featured: false
+keyPoints:
+- Maintenant, sachez que dans la volonté parfaite qui est la dimension des dons spirituels, nous devons passer des songes et visions aux dons spirituels comme les parlers en langues, les paroles de connaissance et les prophéties par l'Esprit de l'Agneau.
+- Les prophéties et les autres dons de révélation, c'est Dieu s'adressant directement à l'homme sans énigmes.
+faq:
+- question: Comment passer des songes et visions aux dons spirituels ?
+  answer: Bien. Maintenant, sachez que dans la volonté parfaite qui est la dimension des dons spirituels, nous devons passer des songes et visions aux dons spirituels comme les parlers en langues, les paroles de connaissance et les prophéties par l’Esprit de l’Agneau.
+- question: Que sont les prophéties et les dons de révélation ?
+  answer: Les prophéties et les autres dons de révélation, c'est Dieu s'adressant directement à l’homme sans énigmes. Ce sont les prémices du millénium.
+related:
+- disposition-optimale
+- don-de-discernement-des-esprits
+- revelation-et-consecration
+source:
+  sermon: Kacou 177
+  url: https://www.philippekacou.org/fr-fr/sermons/177
+  title: La dimension des dons spirituels
+  date: '2026-04-11'
 ---
 
 ## Le passage des songes et visions aux dons spirituels

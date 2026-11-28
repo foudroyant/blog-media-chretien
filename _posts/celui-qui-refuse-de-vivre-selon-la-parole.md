@@ -1,16 +1,42 @@
 ---
-title: "Celui qui refuse de vivre selon le Message... qui meurt d’une maladie."
-excerpt: "Le cancer de la prostate ou de l’utérus, c’est la punition de Dieu sur des gens possédés de démons de sexe."
-coverImage: "/assets/blog/kacou-philippe/refuse/cover.jpg"
+title: Celui qui refuse de vivre selon le Message... qui meurt d’une maladie.
+seoTitle: 'Refuser de vivre selon le Message : les conséquences'
+excerpt: Que dit le Message sur les maladies de longue durée et le refus de vivre selon les révélations ? Un extrait de Kacou 177 sur la sanctification.
 date: "2026-06-04T10:00:00.000Z"
 author:
   name: Kacou Philippe
-  picture: "/assets/blog/authors/kacou-philippe.jpg"
-ogImage:
-  url: "/assets/blog/kacou-philippe/refuse/cover.jpg"
+category: Sainteté
+categorySlug: saintete
+scripture: Kc.177
+keywords:
+- refuser le Message
+- maladie
+- conséquences du péché
+- Kacou 177
+- sanctification
+- Kacou Philippe
+illustration: fire
+featured: false
+keyPoints:
+- Si quelqu'un est conduit par Dieu, il ne conduira pas les gens à s'asseoir dans la chaire du prophète, mais il les conduira à marcher par la révélation.
+- Le 17 décembre 2025, dans une assemblée en Angola, au lieu de prêcher, le pasteur avait mis une prédication audio du prophète.
+faq:
+- question: Que fait celui qui est conduit par Dieu ?
+  answer: Bien. Si quelqu’un est conduit par Dieu, il ne conduira pas les gens à s’asseoir dans la chaire du prophète, mais il les conduira à marcher par la révélation.
+- question: Que peut signifier une maladie de longue durée ?
+  answer: Sache que celui qui refuse de vivre selon le Message et selon ses révélations et qui meurt d’une maladie comme l'hypertension, les hémorroïdes, les ulcères, le diabète, et toute sorte de cancer ou autre maladie de longue durée, cela peut être semblable à un suicide.
+related:
+- oracles-sur-l-homosexualite
+- parlons-de-la-prostitution
+- parlons-de-saintete
+source:
+  sermon: Kacou 177
+  url: https://www.philippekacou.org/fr-fr/sermons/177
+  title: La dimension des dons spirituels
+  date: '2026-04-11'
 ---
 
-## Bienheureux sont les enfants, les insensés... Dieu leur parle presque sans énigmes.  
+## Bienheureux sont les enfants, les insensés... Dieu leur parle presque sans énigmes.
 **Kacou 177 (Kc.177)**
 
 Bien. Si quelqu’un est conduit par Dieu, il ne conduira pas les gens à s’asseoir dans la chaire du prophète, mais il les conduira à marcher par la révélation.

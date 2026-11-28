@@ -1,15 +1,39 @@
 ---
-title: "Parlons de la virginité"
-excerpt: "C’est dans la maison de votre mari que vous devez perdre votre virginité sinon vous êtes une malédiction pour vos parents et pour toute la terre."
-coverImage: "/assets/blog/kacou-philippe/reveil-promis/cover.jpg"
-category: "Enseignement spirituel"
+title: Parlons de la virginité
+seoTitle: 'La virginité : ce que dit le Message'
+excerpt: 'La virginité, la dot et le mariage : un extrait du Message qui rappelle le cadre biblique de la vie conjugale et de la sainteté.'
 date: "2005-04-24T10:00:00.000Z"
 author:
   name: Kacou Philippe
-  picture: "/assets/blog/authors/kacou-philippe.jpg"
-ogImage:
-  url: "/assets/blog/kacou-philippe/reveil-promis/cover.jpg"
+category: Sainteté
+categorySlug: saintete
+scripture: Deutéronome 22 ; 1 Corinthiens 6:9-10
+keywords:
+- virginité
+- mariage
+- dot
+- sainteté
+- péché de sexe
+- Kacou Philippe
+illustration: seed
+featured: false
+keyPoints:
+- Et quand tu prends une fille qu'un homme a mise au monde et que tu la déshonores sans la doter, c'est-à-dire que tu couches avec elle sans la doter, qu'elle l'ait voulu ou pas, tu es un ravisseur et la Bible dit que les ravisseurs n'iront pas au Ciel.
+- Si un poulet vagabond a un tuteur, ce n'est pas une fille qui n'en aura pas.
+faq:
+- question: Où une femme doit-elle perdre sa virginité ?
+  answer: C’est dans la maison de votre mari que vous devez perdre votre virginité sinon vous êtes une malédiction pour vos parents et pour toute la terre.
+- question: Que dit le Message sur la dot ?
+  answer: Et un homme n’a pas le droit de coucher avec une femme qu’il n’a pas doté. Un tel homme est une malédiction pour lui-même, pour sa maison et pour toute la terre.
+related:
+- celui-qui-refuse-de-vivre-selon-la-parole
+- oracles-sur-l-homosexualite
+- parlons-de-la-prostitution
+source:
+  sermon: Kacou 51
+  url: https://www.philippekacou.org/fr-fr/sermons/51
 ---
+
 ## Kacou 51 (Kc.51) : Épître à l’Épouse de Christ
 
 **29** Et quand tu prends une fille qu'un homme a mise au monde et que tu la déshonores sans la doter, c'est-à-dire que tu couches avec elle sans la doter, qu'elle l'ait voulu ou pas, tu es un ravisseur et la Bible dit que les ravisseurs n'iront pas au Ciel. Si un poulet vagabond a un tuteur, ce n'est pas une fille qui n'en aura pas. Et je ne vois pas comment de tels hommes se sont repentis et qu'ils sont pasteurs dans les églises évangéliques.

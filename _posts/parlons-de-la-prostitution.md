@@ -1,26 +1,49 @@
 ---
-title: "Parlons un peu de prostitution"
-excerpt: "Les plus grands centres de prostitution sont les cités universitaires. Et celui qui après le baptême ne se fait pas violence devant le péché et tout désir de sexe ne veut pas être heureux sur la terre."
-coverImage: "/assets/blog/kacou-philippe/reveil-promis/cover.jpg"
-category: "Enseignement spirituel"
+title: Parlons un peu de prostitution
+seoTitle: 'La prostitution : ce que dit le Message'
+excerpt: Les trois formes de prostitution et leurs conséquences spirituelles, expliquées dans un extrait du Message du prophète Kacou Philippe.
 date: "2005-04-24T10:00:00.000Z"
 author:
   name: Kacou Philippe
-  picture: "/assets/blog/authors/kacou-philippe.jpg"
-ogImage:
-  url: "/assets/blog/kacou-philippe/reveil-promis/cover.jpg"
+category: Sainteté
+categorySlug: saintete
+scripture: Matthieu 25:1 ; 1 Corinthiens 6:9-10
+keywords:
+- prostitution
+- trois formes de prostitution
+- sainteté
+- péché de sexe
+- Kacou Philippe
+- Message
+illustration: scroll
+featured: false
+keyPoints:
+- Il y a trois formes de prostitution.
+- La forme normale est quand une femme loue une maison et reçoit aisément ses clients, amants ou copains ou encore si c'est un tel qui a loué la maison pour elle et qu'elle ne reçoit que lui seul.
+faq:
+- question: Combien de formes de prostitution existent ?
+  answer: Il y a trois formes de prostitution.
+- question: Quelle est la forme normale de la prostitution ?
+  answer: La forme normale est quand une femme loue une maison et reçoit aisément ses clients, amants ou copains ou encore si c'est un tel qui a loué la maison pour elle et qu'elle ne reçoit que lui seul.
+related:
+- celui-qui-refuse-de-vivre-selon-la-parole
+- oracles-sur-l-homosexualite
+- parlons-de-saintete
+source:
+  sermon: Kacou 51
+  url: https://www.philippekacou.org/fr-fr/sermons/51
 ---
 
 ## Kacou 51 (Kc.51) : Épître à l’Épouse de Christ
 ### (Prêché le dimanche matin 24 avril 2005 et suivant à Locodjro, Abidjan - Côte d’Ivoire)
 
-**8** Bien ! Prenons maintenant nos Bibles dans Matthieu 25 :1 [Ndr : Frère Philippe lit Matthieu 25 :1] : Alors le Royaume des Cieux sera fait semblable à dix vierges qui, ayant pris leurs lampes, sortirent à la rencontre de l'Époux. 
+**8** Bien ! Prenons maintenant nos Bibles dans Matthieu 25 :1 [Ndr : Frère Philippe lit Matthieu 25 :1] : Alors le Royaume des Cieux sera fait semblable à dix vierges qui, ayant pris leurs lampes, sortirent à la rencontre de l'Époux.
 
 **9** Bien ! Le premier point que je voudrais aborder est la prostitution. Il y a trois formes de prostitution. La forme normale est quand une femme loue une maison et reçoit aisément ses clients, amants ou copains ou encore si c'est un tel qui a loué la maison pour elle et qu'elle ne reçoit que lui seul. Et souvent, elle a un enfant de lui et le présente comme son mari mais *c'est une prostituée de premier rang. C'est pareil pour ce que vous voyez dans les cités universitaires. Les plus grands centres de prostitution sont les cités universitaires.*
 
 **10** Or, dans le premier cas, tout le monde sait qu'elle est prostituée. Son péché de prostitution est comme celui qui vit de prêt à intérêt. Elle est une abomination aux yeux des hommes mais elle ne l'est pas aux yeux de Dieu. Toute la tribu de Juda descend de Tamar, une prostituée de ce genre. Il y a aussi Rahab et ces deux prostituées sont des arrière-grand-mères du roi David et du Seigneur Jésus. Vous voyez ?
 
-**11** Mais la seconde forme de prostitution est une abomination aux yeux de Dieu et c'est quand une jeune fille, un garçon ou une femme entretient des rapports sexuels étant dans la maison de ses parents ou chez un tuteur. Même si c'est avec un seul homme, c'est une prostituée. Si votre enfant ou quelqu'un se prostitue, vivant chez vous, vous devez vous confesser et vous pourriez recevoir une sanction pour cela. [Ndr : L’assemblée dit : « Amen ! »]. 
+**11** Mais la seconde forme de prostitution est une abomination aux yeux de Dieu et c'est quand une jeune fille, un garçon ou une femme entretient des rapports sexuels étant dans la maison de ses parents ou chez un tuteur. Même si c'est avec un seul homme, c'est une prostituée. Si votre enfant ou quelqu'un se prostitue, vivant chez vous, vous devez vous confesser et vous pourriez recevoir une sanction pour cela. [Ndr : L’assemblée dit : « Amen ! »].
 
 **12** Dans Genèse 38, personne n'a vu Tamar avec un homme, mais quand elle devint enceinte... voici ce qui est écrit au verset 24 : « Et il arriva, environ trois mois après qu'on informa Juda, disant : Tamar, ta belle-fille s'est prostituée, et voici, elle est même enceinte de la prostitution. Et Juda dit : faites-la sortir, et qu'elle soit brûlée ». Vous voyez ?
 

@@ -1,19 +1,42 @@
 ---
-title: "Parlons un peu de sainteté"
-excerpt: "Ne touchez à aucun produit dans le but de stimuler votre sexualité. Chaque acte contre nature que vous poserez aura une conséquence sur vous."
-coverImage: "/assets/blog/kacou-philippe/reveil-promis/cover.jpg"
-category: "Enseignement spirituel"
+title: Parlons un peu de sainteté
+seoTitle: La sainteté selon le Message | Kacou Philippe
+excerpt: 'Maquillage, dépigmentation, faux cheveux, contraceptifs : ce que le Message enseigne sur la sainteté et le respect du corps.'
 date: "2023-11-26T10:00:00.000Z"
 author:
   name: Kacou Philippe
-  picture: "/assets/blog/authors/kacou-philippe.jpg"
-ogImage:
-  url: "/assets/blog/kacou-philippe/reveil-promis/cover.jpg"
+category: Sainteté
+categorySlug: saintete
+scripture: 1 Thessaloniciens 4:7 ; Hébreux 12:14
+keywords:
+- sainteté
+- maquillage
+- dépigmentation
+- faux cheveux
+- contraceptifs
+- Kacou Philippe
+illustration: light
+featured: false
+keyPoints:
+- Sois conscient de la présence de Satan qui est là pour pervertir la vérité.
+- Quand le prophète messager te fait connaître que les contraceptifs, les maquillages, la dépigmentation ou l'éclaircissement de la peau et le port de faux cheveux sont des injures contre Dieu et contre son pouvoir de création, Satan sera là pour tordre ta compréhension.
+faq:
+- question: Que dit le Message sur les produits cosmétiques ?
+  answer: Quand le prophète messager te fait connaître que les contraceptifs, les maquillages, la dépigmentation ou l'éclaircissement de la peau et le port de faux cheveux sont des injures contre Dieu et contre son pouvoir de création, Satan sera là pour tordre ta compréhension.
+- question: Comment Satan tord-il la compréhension de la sainteté ?
+  answer: 'Satan te dira : « Ah oui, l''éclaircissement de la peau est mauvais. Mais, ce produit cosmétique n’est pas un produit éclaircissant. C’est juste un produit pour faire ressortir ton vrai teint, c’est pour juste faire briller ta peau ».'
+related:
+- celui-qui-refuse-de-vivre-selon-la-parole
+- oracles-sur-l-homosexualite
+- parlons-de-la-prostitution
+source:
+  sermon: Kacou 157
+  url: https://www.philippekacou.org/fr-fr/sermons/157
 ---
 
 ## Parlons un peu de sainteté
 
-## Kacou 157 (Kc.157) Le prophétisme, les songes et visions 
+## Kacou 157 (Kc.157) Le prophétisme, les songes et visions
 *Révélation donnée le 17 septembre 2023*
 
 **11** Sois conscient de la présence de Satan qui est là pour pervertir la vérité. Par exemple, quand le prophète messager te fait connaître que les contraceptifs, les maquillages, la dépigmentation ou l'éclaircissement de la peau et le port de faux cheveux sont des injures contre Dieu et contre son pouvoir de création, Satan sera là pour tordre ta compréhension.
@@ -22,7 +45,7 @@ ogImage:
 
 ---
 
-## Kacou 158 (Kc.158) Les dons spirituels et leurs manifestations 
+## Kacou 158 (Kc.158) Les dons spirituels et leurs manifestations
 *Révélation donnée le 28 octobre 2023*
 
 **10** Il y a sur la terre, des personnes qui ont sacrifié leurs âmes. Et ce sont leurs pasteurs, prêtres, moines ou imams qui sont leurs prophètes messagers. Peu importe ce que vous leur direz, ils ne croiront jamais tant que cela ne vient pas de leurs guides méchants.
@@ -36,7 +59,6 @@ ogImage:
 **122** Les femmes doivent savoir que si elles meurent avec un implant contraceptif dans le corps, elles iront en enfer comme celui qui est mort avec des photos et vidéos pornographiques dans son téléphone ou dans son ordinateur.
 
 **123** Une femme qui fait un bébé alors que sa fille a commencé à faire des bébés, c’est une femme possédée d’un esprit de sexe. Elle a besoin de délivrance. Quand ta fille fait un bébé, tu dois savoir que tu es une vieille grand-mère qui est appelée à prendre soin de ta fille et de tes petits-enfants. Un enfant plus âgé que son oncle ou sa tante, ce n’est pas normal. C’est un ennemi qui a fait cela.
-
 
 ## Kacou 174 (Kc.174) : Va maintenant en Amérique latine !
 **62** Par les préceptes, Dieu a réglé notre conduite parmi les hommes. Que tu sois riche ou pauvre, que tu sois en ville ou à la campagne ou au village, ne sois pas méchant. Si un animal domestique mange ta nourriture ou mange ce que tu as planté, ne blesse pas l’animal et ne t’en prends pas à son propriétaire. Ne demande pas de remboursement.

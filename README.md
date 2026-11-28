@@ -1,72 +1,119 @@
-# A statically generated blog example using Next.js, Markdown, and TypeScript
+# Media Chrétien
 
-This is the existing [blog-starter](https://github.com/vercel/next.js/tree/canary/examples/blog-starter) plus TypeScript.
+Blog statique d'extraits du Message du prophète Kacou Philippe.
 
-This example showcases Next.js's [Static Generation](https://nextjs.org/docs/app/building-your-application/routing/layouts-and-templates) feature using Markdown files as the data source.
+Le site propose des articles courts, **un seul point par article**, avec le
+texte source cité mot pour mot et un lien vers la prédication complète sur
+[philippekacou.org](https://www.philippekacou.org).
 
-The blog posts are stored in `/_posts` as Markdown files with front matter support. Adding a new Markdown file in there will create a new blog post.
+## Stack
 
-To create the blog posts we use [`remark`](https://github.com/remarkjs/remark) and [`remark-html`](https://github.com/remarkjs/remark-html) to convert the Markdown files into an HTML string, and then send it down as a prop to the page. The metadata of every post is handled by [`gray-matter`](https://github.com/jonschlinkert/gray-matter) and also sent in props to the page.
+- **Next.js (App Router)** avec export statique (`output: "export"`)
+- **TypeScript**
+- **Tailwind CSS**
+- Contenu en **Markdown** dans `_posts/`
+- Aucun backend, aucune base de données, aucun compte utilisateur
+- Aucune image d'article : les illustrations sont des composants SVG
+  déterministes (`ArticleArtwork`)
 
-## Demo
-
-[https://next-blog-starter.vercel.app/](https://next-blog-starter.vercel.app/)
-
-## Deploy your own
-
-[![Deploy with Vercel](https://vercel.com/button)](https://vercel.com/new/clone?repository-url=https://github.com/vercel/next.js/tree/canary/examples/blog-starter&project-name=blog-starter&repository-name=blog-starter)
-
-### Related examples
-
-- [AgilityCMS](/examples/cms-agilitycms)
-- [Builder.io](/examples/cms-builder-io)
-- [ButterCMS](/examples/cms-buttercms)
-- [Contentful](/examples/cms-contentful)
-- [Cosmic](/examples/cms-cosmic)
-- [DatoCMS](/examples/cms-datocms)
-- [DotCMS](/examples/cms-dotcms)
-- [Drupal](/examples/cms-drupal)
-- [Enterspeed](/examples/cms-enterspeed)
-- [Ghost](/examples/cms-ghost)
-- [GraphCMS](/examples/cms-graphcms)
-- [Kontent.ai](/examples/cms-kontent-ai)
-- [MakeSwift](/examples/cms-makeswift)
-- [Payload](/examples/cms-payload)
-- [Plasmic](/examples/cms-plasmic)
-- [Prepr](/examples/cms-prepr)
-- [Prismic](/examples/cms-prismic)
-- [Sanity](/examples/cms-sanity)
-- [Sitecore XM Cloud](/examples/cms-sitecore-xmcloud)
-- [Sitefinity](/examples/cms-sitefinity)
-- [Storyblok](/examples/cms-storyblok)
-- [TakeShape](/examples/cms-takeshape)
-- [Tina](/examples/cms-tina)
-- [Umbraco](/examples/cms-umbraco)
-- [Umbraco heartcore](/examples/cms-umbraco-heartcore)
-- [Webiny](/examples/cms-webiny)
-- [WordPress](/examples/cms-wordpress)
-- [Blog Starter](/examples/blog-starter)
-
-## How to use
-
-Execute [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app) with [npm](https://docs.npmjs.com/cli/init), [Yarn](https://yarnpkg.com/lang/en/docs/cli/create/), or [pnpm](https://pnpm.io) to bootstrap the example:
+## Commandes
 
 ```bash
-npx create-next-app --example blog-starter blog-starter-app
+pnpm install
+pnpm dev        # développement
+pnpm build      # génère le site statique dans out/
+pnpm typecheck  # vérification TypeScript
 ```
 
-```bash
-yarn create next-app --example blog-starter blog-starter-app
+## Structure
+
+```
+_posts/                 Articles Markdown + front matter SEO
+src/app/
+  page.tsx              Accueil
+  blogs/                Bibliothèque complète
+  categories/[category] Pages de thème
+  posts/[slug]          Article
+  a-propos/             Présentation du projet
+  mentions/             Mentions & sources
+  sitemap.ts            Sitemap XML
+  robots.ts             robots.txt
+  feed.xml/route.ts     Flux RSS
+  _components/          Design system et composants
+src/lib/
+  api.ts                Lecture et tri des articles
+  seo.ts                Metadata, JSON-LD, URLs canoniques
+  markdown.ts           Rendu Markdown + numérotation des extraits
+  constants.ts          Configuration du site et des thèmes
 ```
 
-```bash
-pnpm create next-app --example blog-starter blog-starter-app
+## SEO par article
+
+Chaque article dispose de :
+
+- un titre SEO et une méta-description uniques ;
+- une URL canonique ;
+- des mots-clés ciblés ;
+- une section **Points clés** avec des citations exactes ;
+- une FAQ visible avec données structurées `FAQPage` ;
+- un balisage `BlogPosting` + `BreadcrumbList` ;
+- un maillage interne vers les thèmes et les articles liés ;
+- une entrée dans le sitemap et le flux RSS.
+
+Le site expose également `WebSite`, `Organization`, `Blog` et `CollectionPage`
+en JSON-LD, ainsi qu'un `manifest`, des icônes et des métadonnées Open Graph.
+
+## Ajouter un article
+
+1. Créer un fichier dans `_posts/` avec le front matter suivant :
+
+```yaml
+---
+title: "Titre lisible"
+seoTitle: "Titre SEO ciblé | Kacou 183"
+excerpt: "Description de 140 à 160 caractères."
+date: "2026-10-24T10:00:00.000Z"
+author:
+  name: Kacou Philippe
+category: "Vie de l'Église"
+categorySlug: "vie-eglise"
+scripture: "Kc.183:196-201"
+source:
+  sermon: "Kacou 183"
+  title: "Viens, Seigneur Jésus !"
+  date: "24 octobre 2026"
+  url: "https://www.philippekacou.org/fr-fr/sermons/183"
+  verses: "196-201"
+keywords:
+  - "mot-clé principal"
+illustration: "church"
+featured: false
+keyPoints:
+  - "Citation exacte du texte."
+faq:
+  - question: "Question fréquente ?"
+    answer: "Réponse exacte, extraite du texte."
+related:
+  - "un-autre-slug"
+---
 ```
 
-Your blog should be up and running on [http://localhost:3000](http://localhost:3000)! If it doesn't work, post on [GitHub discussions](https://github.com/vercel/next.js/discussions).
+2. Coller le texte source, sans interprétation ni reformulation.
+3. Vérifier que les citations de `keyPoints` et `faq` sont bien présentes dans le
+   texte.
+4. Lancer `pnpm typecheck && pnpm build`.
 
-Deploy it to the cloud with [Vercel](https://vercel.com/new?utm_source=github&utm_medium=readme&utm_campaign=next-example) ([Documentation](https://nextjs.org/docs/deployment)).
+## Déploiement
 
-# Notes
+Le build génère un dossier `out/` entièrement statique. Il peut être servi par
+Vercel, Netlify, GitHub Pages ou n'importe quel hébergement de fichiers.
 
-`blog-starter` uses [Tailwind CSS](https://tailwindcss.com) [(v3.0)](https://tailwindcss.com/blog/tailwindcss-v3).
+URL de production par défaut : `https://blog-media-chretien.vercel.app`.
+
+Pour utiliser un autre domaine, définir `NEXT_PUBLIC_SITE_URL` avant le build.
+
+## Sources
+
+Le site officiel du Message et des prédications est
+[philippekacou.org](https://www.philippekacou.org). Ce blog est indépendant et
+ne remplace pas le site officiel.

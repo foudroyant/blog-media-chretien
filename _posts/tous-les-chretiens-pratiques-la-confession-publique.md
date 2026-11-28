@@ -1,16 +1,42 @@
 ---
-title: "Tous les premiers chrétiens ont pratiqué la confession publique"
-excerpt: "Frères et Sœurs, aimons la confession publique. Tous les premiers chrétiens ont pratiqué la confession publique telle que nous la pratiquons ici."
-coverImage: "/assets/blog/kacou-philippe/disposition-confession/cover.jpg"
+title: Tous les premiers chrétiens ont pratiqué la confession publique
+seoTitle: La confession publique chez les premiers chrétiens
+excerpt: Les premiers chrétiens pratiquaient la confession publique. Un extrait du Message qui rappelle cette pratique et son rôle dans la purification.
 date: "2026-06-04T00:00:00.000Z"
 author:
   name: Kacou Philippe
-  picture: "/assets/blog/authors/kacou-philippe.jpg"
-ogImage:
-  url: "/assets/blog/kacou-philippe/disposition-confession/cover.jpg"
+category: Sainteté
+categorySlug: saintete
+scripture: 1 Jean 1:9 ; Jacques 5:16
+keywords:
+- confession publique
+- premiers chrétiens
+- péché
+- purification
+- Kacou Philippe
+- Église
+illustration: water
+featured: false
+keyPoints:
+- Tous les premiers chrétiens ont pratiqué la confession publique telle que nous la pratiquons ici.
+- De nombreux livres de l'histoire de l'Église parlent de la confession publique.
+faq:
+- question: Les premiers chrétiens pratiquaient-ils la confession publique ?
+  answer: Tous les premiers chrétiens ont pratiqué la confession publique telle que nous la pratiquons ici.
+- question: Jusqu'à quand la confession publique a-t-elle été pratiquée ?
+  answer: Jusqu’au IVᵉ siècle après Jésus-Christ, la confession publique était la seule manière de confesser les péchés que les chrétiens connaissaient.
+related:
+- celui-qui-refuse-de-vivre-selon-la-parole
+- oracles-sur-l-homosexualite
+- parlons-de-la-prostitution
+source:
+  sermon: Kacou 177
+  url: https://www.philippekacou.org/fr-fr/sermons/177
+  title: La dimension des dons spirituels
+  date: '2026-04-11'
 ---
 
-## La confession publique 
+## La confession publique
 **Kacou 177 (Kc.177)**
 
  Frères et Sœurs, aimons la confession publique. Tous les premiers chrétiens ont pratiqué la confession publique telle que nous la pratiquons ici. De nombreux livres de l'histoire de l'Église parlent de la confession publique.

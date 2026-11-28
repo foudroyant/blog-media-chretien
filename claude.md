@@ -1,89 +1,59 @@
-# Claude Project Context – Media Chrétien
+# Contexte du projet — Media Chrétien
 
-## Objectif du projet
-Ce projet est un **blog statique et éditorial** destiné à publier des **extraits courts du Message du prophète Kacou Philippe**.
-Il ne remplace pas le site officiel, mais sert de média de diffusion simple, clair et respectueux.
+## Objectif
 
-Site officiel de référence :
-https://www.philippekacou.org
+Blog statique d'extraits courts du Message du prophète Kacou Philippe. Le blog
+ne remplace pas le site officiel : il sert de média de lecture, de méditation et
+de partage.
 
----
+Site officiel de référence : https://www.philippekacou.org
 
-## Stack technique
-- Framework : **Next.js (App Router)**
-- Contenu : **Markdown local + mdx-remote**
-- UI : **Tailwind CSS + shadcn/ui**
-- Base de données : **Aucune**
-- Authentification : **Aucune**
-- Déploiement : **Static export possible**
-- Langage principal : **TypeScript**
+## Stack
 
----
-
-## Contraintes importantes
-- Le projet doit rester **simple, lisible et statique**
-- Aucun système de login
+- Next.js App Router, export statique (`output: "export"`)
+- TypeScript
+- Tailwind CSS
+- Markdown local dans `_posts/`
+- Aucune base de données, aucun backend, aucune authentification
 - Aucun CMS externe
-- Aucun backend dynamique
-- Les articles sont stockés **localement en fichiers Markdown**
-- Pas de sur-architecture inutile
 
----
+## Contenu
 
-## Ligne éditoriale
-- Textes courts
-- Ton sobre et respectueux
-- Fidélité stricte au Message
-- Aucune interprétation personnelle
-- Aucune modification doctrinale
+- Un article = un seul point.
+- Texte repris tel quel, sans interprétation ni reformulation doctrinale.
+- Toujours citer la prédication source, la date, les numéros d'extraits et
+  l'URL officielle.
+- Les titres, descriptions, mots-clés et FAQ servent au référencement et à la
+  lecture ; ils ne doivent pas ajouter de doctrine.
 
----
+## Design
 
-## Design & UI
-- Couleurs principales :
-  - Jaune
-  - Vert
-  - Blanc
-- Variantes autorisées (teintes claires et foncées)
-- UI épurée
-- Utilisation exclusive de **shadcn/ui** pour les composants
-- Pas d’effets visuels excessifs
+- Palette : ivoire, vert forêt, ambre, blanc cassé.
+- Typographie éditoriale : Fraunces (titres) + Manrope (texte).
+- Illustrations d'articles : composants SVG déterministes, jamais d'images
+  générées ou importées pour illustrer un article.
+- Interface sobre, lisible, accessible, sans effets excessifs.
+- Thème clair uniquement.
 
----
+## SEO
 
-## Pages attendues
-- `/` : Accueil avec texte introductif + liste d’extraits
-- `/articles/[slug]` : Lecture d’un extrait
-- `/mentions` (optionnel) : Mention du site officiel
-- Footer avec lien vers le site complet
+Chaque article doit conserver :
 
----
+- un `seoTitle` et un `excerpt` uniques ;
+- une URL canonique ;
+- des `keywords` ciblés ;
+- des `keyPoints` et une `faq` dont les réponses sont extraites du texte ;
+- des `related` pour le maillage interne ;
+- une entrée dans le sitemap et le flux RSS.
 
-## Règles pour Claude Code
-- Toujours privilégier la **simplicité**
-- Éviter les abstractions complexes
-- Pas de dépendances inutiles
-- Code lisible, maintenable, pédagogique
-- Respecter les conventions Next.js App Router
-- Ne pas proposer d’authentification ou de backend
+## Règles
 
----
+- Ne pas ajouter de fonctionnalités non demandées.
+- Ne pas introduire de base de données ni de CMS.
+- Ne pas modifier le positionnement spirituel du projet.
+- Ne pas générer de contenu doctrinal inventé.
+- Vérifier `pnpm typecheck` et `pnpm build` avant de livrer.
 
-## Modèles IA utilisés via OpenRouter
-- Sonnet : Coding principal
-- Opus : Architecture et réflexion
-- Haiku : Ajustements rapides
+## Priorité
 
----
-
-## Ce que Claude doit éviter
-- Ajouter des fonctionnalités non demandées
-- Introduire une base de données
-- Proposer un CMS
-- Modifier le positionnement spirituel du projet
-- Générer du contenu doctrinal inventé
-
----
-
-## Priorité absolue
-Clarté, fidélité, sobriété, respect du Message.
+Clarté, fidélité au texte, sobriété, respect du Message.

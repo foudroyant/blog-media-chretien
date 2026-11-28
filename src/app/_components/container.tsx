@@ -1,9 +1,22 @@
-type Props = {
-  children?: React.ReactNode;
-};
+import type { ReactNode } from "react";
 
-const Container = ({ children }: Props) => {
-  return <div className="container mx-auto px-5">{children}</div>;
-};
+import { cn } from "@/lib/utils";
 
-export default Container;
+export function Container({
+  children,
+  className,
+}: {
+  children: ReactNode;
+  className?: string;
+}) {
+  return (
+    <div
+      className={cn(
+        "mx-auto w-full max-w-8xl px-5 sm:px-8 lg:px-10",
+        className,
+      )}
+    >
+      {children}
+    </div>
+  );
+}

@@ -1,0 +1,18 @@
+{
+  "name": "Media Chrétien",
+  "short_name": "Media Chrétien",
+  "description": "Extraits courts et fidèles du Message du prophète Kacou Philippe.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F7F3EA",
+  "theme_color": "#F7F3EA",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "/icon.png",
+      "sizes": "970x970",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

@@ -1,16 +1,37 @@
 ---
-title: "Une autre prophétie de la Sœur Annette"
-excerpt: "Si une prophétie te donne une sanction ou te chasse de l'assemblée, le premier juge, c'est toi. Soit tu obéis ou tu plaides si tu crois que c’est Dieu, soit tu n'obéis pas si tu crois que c’est le diable."
-coverImage: "/assets/blog/kacou-philippe/reveil-cam/cover.jpg"
+title: Une autre prophétie de la Sœur Annette
+seoTitle: Une prophétie de la Sœur Annette | Sanctions
+excerpt: 'Sanctions, révélations et discernement : un extrait qui revient sur une prophétie de la Sœur Annette et sur la manière de la recevoir.'
 date: "2026-06-04T00:00:00.000Z"
 author:
   name: Kacou Philippe
-  picture: "/assets/blog/authors/kacou-philippe.jpg"
-ogImage:
-  url: "/assets/blog/kacou-philippe/reveil-cam/cover.jpg"
+category: Témoignages
+categorySlug: temoignage
+scripture: Kc.168
+keywords:
+- prophétie Sœur Annette
+- sanctions
+- révélations
+- assemblée
+- Kacou 168
+- Kacou Philippe
+illustration: eye
+featured: false
+keyPoints:
+- Le dimanche 15 mars 2026, la Sœur Annette donna encore une prophétie qui était comme la suite de la prophétie qu'elle avait donnée le 1ᵉʳ février 2026.
+- Et la prophétie donna deux mois de sanctions dehors à trois Sœurs, dont la femme du pasteur.
+faq:
+- question: Que faire quand une prophétie donne une sanction ?
+  answer: Si une prophétie te donne une sanction ou te chasse de l'assemblée, le premier juge, c'est toi.
+- question: Que s'est-il passé le 15 mars 2026 ?
+  answer: Le dimanche 15 mars 2026, la Sœur Annette donna encore une prophétie qui était comme la suite de la prophétie qu’elle avait donnée le 1ᵉʳ février 2026.
+related:
+- diacre-devenu-fou
+- manifestation-spirituelle-au-gabon
+- une-manifestation-au-cameroun
 ---
 
- Le dimanche 15 mars 2026, la Sœur Annette donna encore une prophétie qui était comme la suite de la prophétie qu’elle avait donnée le 1ᵉʳ février 2026. La prophétie touchait les membres de l’assemblée. Et la prophétie donna deux mois de sanctions dehors à trois Sœurs, dont la femme du pasteur.
+Le dimanche 15 mars 2026, la Sœur Annette donna encore une prophétie qui était comme la suite de la prophétie qu’elle avait donnée le 1ᵉʳ février 2026. La prophétie touchait les membres de l’assemblée. Et la prophétie donna deux mois de sanctions dehors à trois Sœurs, dont la femme du pasteur.
 
  Si une prophétie te donne une sanction ou te chasse de l'assemblée, le premier juge, c'est toi. Soit tu obéis ou tu plaides si tu crois que c’est Dieu, soit tu n'obéis pas si tu crois que c’est le diable. Tes révélations doivent pouvoir te situer. Aussi, je vous ai clairement enseigné la nature et le but du bouc et du bélier dans Kc.168.
 
@@ -33,4 +54,4 @@ ogImage:
  Et dans un rêve, la Sœur Annette a vu qu’elle tenait la roue d'une brouette détruite. La brouette, c’est le symbole de la reconstruction. Soit elle a elle-même détruit la brouette, soit c'est l’assemblée qui a détruit la brouette à la réunion de ce mardi 17 mars 2026.
  Néanmoins, par rapport au bouc, que la personne qui prophétise soit violente, incohérente dans ses paroles ou devienne folle après avoir prophétisé, tout est selon ce que vous méritez. Aussi, le bouc et le bélier, ce sont des tâtonnements vers la chose parfaite.
 
-  Et selon le penchant de vos cœurs, Dieu peut envoyer un esprit de mensonge contre vous comme on le voit dans 1 Rois 22. Et si vous refusez la repentance et le changement de vie, Dieu peut utiliser d’autres moyens plus durs contre vous.
+ Et selon le penchant de vos cœurs, Dieu peut envoyer un esprit de mensonge contre vous comme on le voit dans 1 Rois 22. Et si vous refusez la repentance et le changement de vie, Dieu peut utiliser d’autres moyens plus durs contre vous.

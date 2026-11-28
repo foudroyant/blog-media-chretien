@@ -1,18 +1,35 @@
 ---
-title: "La biographie du prophète Kacou Philippe"
-excerpt: "Découvrez le parcours du prophète Kacou Philippe, de sa jeunesse en Côte d’Ivoire à son ministère, ses enseignements, ses conférences, ses voyages missionnaires et ses services de guérison."
-coverImage: "https://www.philippekacou.org/_next/image?url=%2Fimages%2Fphoto-prophete.jpg&w=256&q=75"
+title: La biographie du prophète Kacou Philippe
+seoTitle: 'Kacou Philippe : biographie du prophète'
+excerpt: 'Découvrez le parcours du prophète Kacou Philippe : sa jeunesse en Côte d''Ivoire, son ministère, ses enseignements et ses voyages missionnaires.'
 date: "2026-06-04T10:00:00.000Z"
 author:
   name: Kacou Philippe
-  picture: "https://www.philippekacou.org/_next/image?url=%2Fimages%2Fphoto-prophete.jpg&w=256&q=75"
-ogImage:
-  url: "https://www.philippekacou.org/_next/image?url=%2Fimages%2Fphoto-prophete.jpg&w=256&q=75"
+category: Biographie
+categorySlug: biographie
+scripture: Matthieu 25:6 ; Apocalypse 12:14
+keywords:
+- Kacou Philippe
+- biographie
+- prophète ivoirien
+- Message de Matthieu 25:6
+- Côte d'Ivoire
+- ministère prophétique
+illustration: portrait
+featured: false
+keyPoints:
+- Le prophète Kacou Philippe est une figure religieuse ivoirienne connue pour son ministère prophétique débuté en 2002.
+- Son parcours, marqué par des visions, des enseignements doctrinaux et des campagnes missionnaires, a suscité de nombreux débats dans le monde chrétien francophone.
+faq:
+- question: Qui est le prophète Kacou Philippe ?
+  answer: Le prophète Kacou Philippe est une figure religieuse ivoirienne connue pour son ministère prophétique débuté en 2002.
+- question: Où et quand Kacou Philippe est-il né ?
+  answer: Kacou Philippe naît en décembre 1972 à Katadji, dans le département de Sikensi en Côte d’Ivoire.
+related:
+- les-visions-de-1993
+- le-reveil-promis
+- deux-colombes-vision-1993
 ---
-
-# La biographie du prophète Kacou Philippe
-
-![Kacou Philippe](https://www.philippekacou.org/_next/image?url=%2Fimages%2Fphoto-prophete.jpg&w=256&q=75)
 
 Le prophète Kacou Philippe est une figure religieuse ivoirienne connue pour son ministère prophétique débuté en 2002. Son parcours, marqué par des visions, des enseignements doctrinaux et des campagnes missionnaires, a suscité de nombreux débats dans le monde chrétien francophone.
 

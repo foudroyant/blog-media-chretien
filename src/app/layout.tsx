@@ -1,21 +1,121 @@
-import Footer from "@/app/_components/footer";
-import Navbar from "@/app/_components/navbar";
-import { HOME_OG_IMAGE_URL } from "@/lib/constants";
-import type { Metadata } from "next";
-import { Inter } from "next/font/google";
-import cn from "classnames";
-import { ThemeSwitcher } from "./_components/theme-switcher";
-import { Analytics } from "@vercel/analytics/next"
+import type { Metadata, Viewport } from "next";
+import { Fraunces, Manrope } from "next/font/google";
+
+import { JsonLd } from "@/app/_components/json-ld";
+import { SiteFooter } from "@/app/_components/site-footer";
+import { SiteHeader } from "@/app/_components/site-header";
+import {
+  AUTHOR_NAME,
+  FACEBOOK_URL,
+  OFFICIAL_URL,
+  SITE_DESCRIPTION,
+  SITE_KEYWORDS,
+  SITE_LOCALE,
+  SITE_NAME,
+  SITE_TITLE,
+  SITE_URL,
+} from "@/lib/constants";
+import { organizationJsonLd, websiteJsonLd } from "@/lib/seo";
+import { cn } from "@/lib/utils";
 import "./globals.css";
 
-const inter = Inter({ subsets: ["latin"] });
+const fraunces = Fraunces({
+  subsets: ["latin"],
+  variable: "--font-display",
+  display: "swap",
+});
+
+const manrope = Manrope({
+  subsets: ["latin"],
+  variable: "--font-sans",
+  display: "swap",
+});
 
 export const metadata: Metadata = {
-  title: "Media Chrétien - Extraits du Message de Kacou Philippe",
-  description: "Extraits courts, clairs et méditatifs du Message du prophète Kacou Philippe pour faciliter la lecture, la réflexion et le partage.",
-  openGraph: {
-    images: [HOME_OG_IMAGE_URL],
+  metadataBase: new URL(SITE_URL),
+  title: {
+    default: SITE_TITLE,
+    template: `%s | ${SITE_NAME}`,
   },
+  description: SITE_DESCRIPTION,
+  keywords: SITE_KEYWORDS,
+  applicationName: SITE_NAME,
+  authors: [{ name: AUTHOR_NAME, url: OFFICIAL_URL }],
+  creator: SITE_NAME,
+  publisher: SITE_NAME,
+  category: "religion",
+  referrer: "origin-when-cross-origin",
+  formatDetection: {
+    email: false,
+    address: false,
+    telephone: false,
+  },
+  alternates: {
+    canonical: SITE_URL,
+    types: {
+      "application/rss+xml": `${SITE_URL}/feed.xml`,
+    },
+  },
+  openGraph: {
+    type: "website",
+    url: SITE_URL,
+    siteName: SITE_NAME,
+    locale: SITE_LOCALE,
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    images: [
+      {
+        url: "/assets/logo.png",
+        width: 970,
+        height: 970,
+        alt: `${SITE_NAME} — extraits du Message de Kacou Philippe`,
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: SITE_TITLE,
+    description: SITE_DESCRIPTION,
+    images: ["/assets/logo.png"],
+  },
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+      "max-video-preview": -1,
+    },
+  },
+  icons: {
+    icon: [
+      { url: "/favicon/favicon.ico" },
+      { url: "/favicon/favicon-32x32.png", sizes: "32x32", type: "image/png" },
+      { url: "/favicon/favicon-16x16.png", sizes: "16x16", type: "image/png" },
+      { url: "/icon.png", sizes: "970x970", type: "image/png" },
+    ],
+    apple: [
+      {
+        url: "/favicon/apple-touch-icon.png",
+        sizes: "180x180",
+        type: "image/png",
+      },
+    ],
+    shortcut: "/favicon/favicon.ico",
+  },
+  manifest: "/site.webmanifest",
+  other: {
+    "facebook:page": FACEBOOK_URL,
+  },
+};
+
+export const viewport: Viewport = {
+  width: "device-width",
+  initialScale: 1,
+  themeColor: "#F7F3EA",
+  colorScheme: "light",
 };
 
 export default function RootLayout({
@@ -24,48 +124,15 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <head>
-        <link
-          rel="apple-touch-icon"
-          sizes="180x180"
-          href="/favicon/apple-touch-icon.png"
-        />
-        <link
-          rel="icon"
-          type="image/png"
-          sizes="32x32"
-          href="/favicon/favicon-32x32.png"
-        />
-        <link
-          rel="icon"
-          type="image/png"
-          sizes="16x16"
-          href="/favicon/favicon-16x16.png"
-        />
-        <link rel="shortcut icon" href="/favicon/favicon.ico" />
-        <link rel="manifest" href="/favicon/site.webmanifest" />
-        <link
-          rel="mask-icon"
-          href="/favicon/safari-pinned-tab.svg"
-          color="#000000"
-        />
-        <meta name="msapplication-TileColor" content="#000000" />
-        <meta
-          name="msapplication-config"
-          content="/favicon/browserconfig.xml"
-        />
-        <meta name="theme-color" content="#000" />
-        <link rel="alternate" type="application/rss+xml" href="/feed.xml" />
-      </head>
-      <body
-        className={cn(inter.className, "dark:bg-slate-900 dark:text-slate-400")}
-      >
-        <ThemeSwitcher />
-        <Navbar />
-        <div className="min-h-screen">{children}</div>
-        <Footer />
-        <Analytics/>
+    <html lang="fr" className={cn(fraunces.variable, manrope.variable)}>
+      <body className="min-h-screen bg-paper font-sans text-ink antialiased">
+        <a href="#contenu" className="skip-link">
+          Aller au contenu
+        </a>
+        <JsonLd data={[websiteJsonLd(), organizationJsonLd()]} />
+        <SiteHeader />
+        <main id="contenu">{children}</main>
+        <SiteFooter />
       </body>
     </html>
   );

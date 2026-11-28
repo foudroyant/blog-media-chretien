@@ -1,16 +1,37 @@
 ---
-title: "Un diacre devenu fou"
-excerpt: "Si vous refusez d’obéir à Dieu, vous obéirez à Satan."
-coverImage: "/assets/blog/kacou-philippe/diacre-fou/cover.jpg"
+title: Un diacre devenu fou
+seoTitle: 'Un diacre devenu fou : obéir à Dieu ou à Satan'
+excerpt: L'histoire d'un diacre qui cachait ses péchés et les conséquences de la désobéissance. Un extrait du Message sur la confession publique.
 date: "2026-06-04T00:00:00.000Z"
 author:
   name: Kacou Philippe
-  picture: "/assets/blog/authors/kacou-philippe.jpg"
-ogImage:
-  url: "/assets/blog/kacou-philippe/diacre-fou/cover.jpg"
+category: Témoignages
+categorySlug: temoignage
+scripture: Kc.17
+keywords:
+- diacre devenu fou
+- obéir à Dieu
+- confession publique
+- sanction divine
+- Kacou Philippe
+- témoignage
+illustration: fire
+featured: false
+keyPoints:
+- 'Au culte du soir du mercredi 11 mars 2026 dans une assemblée d''Angola, un diacre qui cachait ses péchés se leva et prophétisa en pleine prédication en disant : « Mon serviteur, arrête ta prédication !'
+- Fais écouter Kc.17 à l'assemblée car il y a plusieurs personnes parmi vous qui cachent leurs péchés ».
+faq:
+- question: Que devient un diacre qui cache ses péchés ?
+  answer: Si vous refusez d’obéir à Dieu, vous obéirez à Satan.
+- question: Que montre l'histoire du diacre devenu fou ?
+  answer: Le 20 mars 2026, le pasteur Semassa du Bénin est devenu fou. Et c'est dans sa folie que sa femme a avoué aux Frères qu'elle et son mari ne marchaient pas selon le Message.
+related:
+- manifestation-spirituelle-au-gabon
+- une-autre-prophetie-de-la-soeur-annette
+- une-manifestation-au-cameroun
 ---
 
- Au culte du soir du mercredi 11 mars 2026 dans une assemblée d’Angola, un diacre qui cachait ses péchés se leva et prophétisa en pleine prédication en disant : « Mon serviteur, arrête ta prédication ! Fais écouter Kc.17 à l'assemblée car il y a plusieurs personnes parmi vous qui cachent leurs péchés ».
+Au culte du soir du mercredi 11 mars 2026 dans une assemblée d’Angola, un diacre qui cachait ses péchés se leva et prophétisa en pleine prédication en disant : « Mon serviteur, arrête ta prédication ! Fais écouter Kc.17 à l'assemblée car il y a plusieurs personnes parmi vous qui cachent leurs péchés ».
 
  Tout effrayé, le prédicateur arrêta la prédication et fit écouter Kc.17. L’assemblée était contente. Mais la même nuit, après la prophétie, le diacre commença les premiers signes de folie.
 

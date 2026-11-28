@@ -1,44 +1,45 @@
 import type { Config } from "tailwindcss";
 
 const config: Config = {
-  darkMode: "class",
-  content: [
-    "./src/pages/**/*.{js,ts,jsx,tsx,mdx}",
-    "./src/components/**/*.{js,ts,jsx,tsx,mdx}",
-    "./src/app/**/*.{js,ts,jsx,tsx,mdx}",
-  ],
+  content: ["./src/**/*.{js,ts,jsx,tsx,mdx}"],
   theme: {
     extend: {
-      backgroundImage: {
-        "gradient-radial": "radial-gradient(var(--tw-gradient-stops))",
-        "gradient-conic":
-          "conic-gradient(from 180deg at 50% 50%, var(--tw-gradient-stops))",
-      },
       colors: {
-        "accent-1": "#FAFAFA",
-        "accent-2": "#EAEAEA",
-        "accent-7": "#333",
-        success: "#0070f3",
-        cyan: "#79FFE1",
+        paper: "#F7F3EA",
+        "paper-deep": "#EFE6D5",
+        cream: "#FBF8F1",
+        ink: "#14231B",
+        "ink-soft": "#425147",
+        forest: "#14523B",
+        "forest-deep": "#0C3528",
+        moss: "#5E7F63",
+        amber: "#D9A441",
+        "amber-soft": "#F2D08A",
+        clay: "#A9543A",
       },
-      spacing: {
-        28: "7rem",
+      fontFamily: {
+        sans: ["var(--font-sans)", "system-ui", "sans-serif"],
+        display: ["var(--font-display)", "Georgia", "serif"],
+      },
+      maxWidth: {
+        "8xl": "88rem",
+      },
+      borderRadius: {
+        "4xl": "2rem",
       },
       letterSpacing: {
-        tighter: "-.04em",
-      },
-      fontSize: {
-        "5xl": "2.5rem",
-        "6xl": "2.75rem",
-        "7xl": "4.5rem",
-        "8xl": "6.25rem",
+        tightest: "-0.05em",
       },
       boxShadow: {
-        sm: "0 5px 10px rgba(0, 0, 0, 0.12)",
-        md: "0 8px 30px rgba(0, 0, 0, 0.12)",
+        soft: "0 24px 70px -40px rgba(20, 35, 27, 0.45)",
+        card: "0 1px 0 rgba(20, 35, 27, 0.06), 0 24px 55px -40px rgba(20, 35, 27, 0.45)",
+      },
+      transitionTimingFunction: {
+        editorial: "cubic-bezier(0.22, 1, 0.36, 1)",
       },
     },
   },
   plugins: [],
 };
+
 export default config;

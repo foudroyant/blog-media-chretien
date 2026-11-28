@@ -1,16 +1,38 @@
 ---
-title: "Une manifestion au Cameroun"
-excerpt: "Et la prophétie dura environ 20 minutes et toucha plusieurs points du Message au Cameroun."
-coverImage: "/assets/blog/kacou-philippe/reveil-cameroun/cover.jpg"
+title: Une manifestation au Cameroun
+seoTitle: 'Une manifestation au Cameroun : prophétie'
+excerpt: Le 1er février 2026, à Douala, une prophétie de la Sœur Annette interrompt un culte et appelle à tenir un service de guérison.
 date: "2026-06-04T10:00:00.000Z"
 author:
   name: Kacou Philippe
-  picture: "/assets/blog/authors/kacou-philippe.jpg"
-ogImage:
-  url: "/assets/blog/kacou-philippe/reveil-cameroun/cover.jpg"
+category: Témoignages
+categorySlug: temoignage
+scripture: 1 Corinthiens 12
+keywords:
+- manifestation Cameroun
+- prophétie
+- service de guérison
+- Douala
+- Sœur Annette
+- Kacou Philippe
+illustration: doves
+featured: false
+keyPoints:
+- Le dimanche 1er février 2026, dans une assemblée de Douala, au Cameroun, il devait y avoir un service de guérison, mais l'apôtre Didier Mingah, qui est leur pasteur, l'annula parce qu'il n'y avait pas d'invités.
+- Il décida d'un simple culte avec l'écoute d'une prédication audio du prophète.
+faq:
+- question: Que s'est-il passé lors de la manifestation au Cameroun ?
+  answer: Le dimanche 1er février 2026, dans une assemblée de Douala, au Cameroun, il devait y avoir un service de guérison, mais l’apôtre Didier Mingah, qui est leur pasteur, l’annula parce qu’il n’y avait pas d’invités.
+- question: Que dit la prophétie de la Sœur Annette ?
+  answer: 'À peine la prédication du prophète commencée, la Sœur Annette prophétisa, disant : « Arrêtez la prédication ! Didier Mingah, ne t’ai-je pas dit de tenir un service de guérison ? Pourquoi désobéis-tu à ma parole ? Fais ce que je t’ai dit ! Il y a des malades dans cette assemblée ! … ».'
+related:
+- diacre-devenu-fou
+- manifestation-spirituelle-au-gabon
+- une-autre-prophetie-de-la-soeur-annette
 ---
 
- Bien. Le dimanche 1er février 2026, dans une assemblée de Douala, au Cameroun, il devait y avoir un service de guérison, mais l’apôtre Didier Mingah, qui est leur pasteur, l’annula parce qu’il n’y avait pas d’invités. Il décida d’un simple culte avec l’écoute d’une prédication audio du prophète.
+
+Bien. Le dimanche 1er février 2026, dans une assemblée de Douala, au Cameroun, il devait y avoir un service de guérison, mais l’apôtre Didier Mingah, qui est leur pasteur, l’annula parce qu’il n’y avait pas d’invités. Il décida d’un simple culte avec l’écoute d’une prédication audio du prophète.
 
  À peine la prédication du prophète commencée, la Sœur Annette prophétisa, disant : « Arrêtez la prédication ! Didier Mingah, ne t’ai-je pas dit de tenir un service de guérison ? Pourquoi désobéis-tu à ma parole ? Fais ce que je t’ai dit ! Il y a des malades dans cette assemblée ! … ».
 

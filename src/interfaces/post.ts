@@ -1,15 +1,48 @@
-import { type Author } from "./author";
+export type Author = {
+  name: string;
+};
+
+export type SermonSource = {
+  sermon: string;
+  title?: string;
+  date?: string;
+  url: string;
+  verses?: string;
+};
+
+export type FaqItem = {
+  question: string;
+  answer: string;
+};
 
 export type Post = {
   slug: string;
   title: string;
-  date: string;
-  coverImage: string;
-  author: Author;
+  seoTitle?: string;
   excerpt: string;
-  ogImage: {
-    url: string;
-  };
+  date: string;
+  author: Author;
+  category: string;
+  categorySlug: string;
+  scripture?: string;
+  source?: SermonSource;
+  keywords: string[];
+  illustration: string;
+  featured?: boolean;
+  keyPoints?: string[];
+  faq?: FaqItem[];
+  related?: string[];
   content: string;
-  preview?: boolean;
+  readingTime: number;
+};
+
+export type PostSummary = Omit<Post, "content" | "readingTime"> & {
+  readingTime: number;
+};
+
+export type Category = {
+  slug: string;
+  label: string;
+  description: string;
+  count: number;
 };
