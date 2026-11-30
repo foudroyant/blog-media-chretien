@@ -99,6 +99,38 @@ Kacou 17 cite ensuite deux dictionnaires :
 >
 > — Kacou 17, §19
 
+## Ceux qui n’en veulent pas
+
+> La confession publique est un cauchemar pour les ouvriers de péchés dans les assemblées.
+>
+> — Kacou 17, §27
+
+> Ils sont tristes quand on parle de confession publique.
+>
+> — Kacou 17, §27
+
+> le Message est vrai et je veux bien venir mais si vous supprimez la confession publique, vous ferez beaucoup plus de convertis !
+>
+> — Kacou 17, §27
+
+> Mais, s'il en est ainsi, ne péchez donc pas !
+>
+> — Kacou 17, §28
+
+> Toute confession doit être publique devant l'assemblée.
+>
+> — Kacou 17, §28
+
+## Job et la confession publique
+
+> Si j'ai couvert ma transgression comme Adam, en cachant mon iniquité dans mon sein,
+>
+> — Kacou 17, §29
+
+> Si vous avez eu la force de pécher et que vous avez honte ou peur de confesser cela publiquement comme Job, alors une malédiction sera sur vous et sur ce à quoi vous mettrez la main !
+>
+> — Kacou 17, §30
+
 ## Jean 8 et l’histoire d’Acan
 
 > Dans les Évangiles, dans Jean 8, une femme adultère devait être lapidée mais elle a pu atteindre le carrefour de la loi et de la grâce et là, la grâce a prévalu.
