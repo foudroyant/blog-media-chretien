@@ -30,7 +30,9 @@ export function VideoCard({ video, featured = false, index = 0 }: Props) {
         className={cn(
           "relative overflow-hidden bg-forest",
           featured
-            ? "min-h-[320px] lg:min-h-[520px]"
+            ? landscape
+              ? "min-h-[320px] lg:min-h-[520px]"
+              : "aspect-[4/5] min-h-[320px] max-h-[720px]"
             : landscape
               ? "aspect-video"
               : portrait
