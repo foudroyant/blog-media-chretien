@@ -24,12 +24,11 @@ export function LazyVideo({
   playLabel = "Lire la vidéo",
 }: Props) {
   const [playing, setPlaying] = useState(false);
-  const fit = width > height ? "object-contain" : "object-cover";
 
   if (playing) {
     return (
       <video
-        className={cn("h-full w-full bg-forest", fit, className)}
+        className={cn("h-full w-full bg-forest object-contain", className)}
         src={src}
         poster={poster}
         width={width}
@@ -61,10 +60,7 @@ export function LazyVideo({
         loading="lazy"
         width={width}
         height={height}
-        className={cn(
-          "h-full w-full transition duration-700 ease-editorial group-hover:scale-[1.03]",
-          fit,
-        )}
+        className="h-full w-full object-cover object-top transition duration-700 ease-editorial group-hover:scale-[1.03]"
       />
       <span
         aria-hidden="true"

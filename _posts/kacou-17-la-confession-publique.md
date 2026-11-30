@@ -16,17 +16,27 @@ keywords:
 - saint Benoît
 - concile de Latran
 - concile de Trente
+- Louis XI
+- François Ier
+- Kippour
+- Néhémie 9
 illustration: water
 featured: false
 keyPoints:
 - La confession auriculaire, c’est-à-dire la confession des péchés à un prêtre ou à un pasteur, est une institution humaine (Kacou 17, §11).
 - La confession publique fut abolie vers la fin du IIIème siècle et fut remplacée par la confession auriculaire (Kacou 17, §12).
+- Le roi Louis XI se confessait dès qu’il avait commis un grand crime (Kacou 17, §14).
+- En Israël, au jeûne du Kippour, la confession était publique, un quart de la journée (Kacou 17, §16).
 - Depuis les apôtres jusqu’au IVème siècle, c’était la confession publique (Kacou 17, §19).
 faq:
 - question: Qu’appelle-t-on la confession auriculaire ?
   answer: La confession auriculaire, c’est-à-dire la confession des péchés à un prêtre ou à un pasteur, est une institution humaine (Kacou 17, §11).
 - question: Quand la confession auriculaire a-t-elle été imposée, selon Kacou 17 ?
   answer: En l’an 1215, la confession auriculaire a été imposée au concile de Latran et rendue obligatoire (Kacou 17, §12).
+- question: Que dit Kacou 17 sur Louis XI ?
+  answer: Le roi Louis XI se confessait dès qu’il avait commis un grand crime et il avait, dès lors, le cœur soulagé et la conscience libre (Kacou 17, §14).
+- question: La confession était-elle publique au jeûne du Kippour ?
+  answer: Selon Kacou 17, en Israël, au jeûne du Kippour, tous les Juifs se rassemblaient et confessaient leurs péchés publiquement pendant un quart de la journée, et l’auteur renvoie à Néhémie 9 :1 à 3 (Kacou 17, §16).
 - question: Où lire le chapitre 17 en entier ?
   answer: Le texte officiel est publié sur philippekacou.org, à l’adresse https://www.philippekacou.org/fr-fr/sermons/17.
 related:
@@ -60,6 +70,18 @@ source:
 > Dire ses péchés à un prêtre ou à un pasteur, cela ne s'appelle pas confession mais confidence. Vous avez fait des confidences à un prêtre ou pasteur pour soulager votre conscience mais ne parlez pas de confession. La confession auriculaire ou privée est un héritage catholique.
 >
 > — Kacou 17, §17
+
+## Des rois et des empereurs
+
+> Et en complicité avec les prêtres, des rois et empereurs profitaient de la confession auriculaire pour commettre des crimes. Le roi Louis XI se confessait dès qu’il avait commis un grand crime et il avait, dès lors, le cœur soulagé et la conscience libre. Il se confessait souvent or si c'était la confession publique, il ne le ferait pas. Et en ce même temps, cette pratique protégeait leur trône. En Normandie, un jeune homme s'est confessé à un prêtre disant qu’il avait voulu tuer le roi François Ier. Le prêtre avisa le roi et il s'en suivit ce que vous savez. Or si c'était en confession publique, le roi ne pouvait rien faire à ce jeune homme. Vous voyez ?
+>
+> — Kacou 17, §14
+
+## Au jeûne du Kippour
+
+> Vérifiez l'histoire et vous verrez qu'en Israël, au jeûne du Kippour c’est-à-dire grand pardon, la confession était publique. Ce jour-là, tous les Juifs se rassemblaient et confessaient leurs péchés publiquement pendant un quart de la journée ! Pas un quart d’heure mais un quart de la journée, les uns après les autres… Lisez Néhémie 9 :1 à 3 et vous verrez cela ! Vous voyez ?
+>
+> — Kacou 17, §16
 
 ## Une histoire selon l’auteur
 

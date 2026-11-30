@@ -19,6 +19,10 @@ Format : **1080 × 1350 (4:5)**, 30 fps, 30 s par défaut, jusqu'à 60 s si le
 sujet l'exige. Une vidéo peut être produite en **1920 × 1080 (16:9)** quand le
 sujet réclame de la largeur (frise chronologique, citations longues, diffusion
 YouTube) ; le site adapte alors le cadre et passe la vidéo en `object-contain`.
+Le format **1080 × 1920 (9:16)** est utilisé pour les Shorts, Reels et TikTok :
+le texte reste dans la zone sûre des trois plateformes (x 120–960, y 288–840),
+l'illustration peut descendre plus bas, et le contrôle `hyperframes check`
+doit rester à zéro avertissement.
 
 ## 2. Modèles OpenRouter
 
@@ -166,6 +170,10 @@ Cible : −16 à −14 LUFS, true peak ≤ −1 dBTP.
    n'est monté qu'au clic. Aucun chargement vidéo à l'ouverture de la page.
    Pour une vidéo 16:9, renseigner `width: 1920, height: 1080` : les cartes
    passent en cadre 16:9 et la vidéo est affichée entière (`object-contain`).
+   Pour une vidéo 9:16, renseigner `width: 1080, height: 1920` : les cartes
+   passent en cadre 9:16. La lecture ne recadre jamais l'image
+   (`object-contain`) ; seule la vignette est recadrée (`object-cover
+   object-top`).
 5. Lancer `pnpm typecheck && pnpm build`, puis pousser.
 
 ## 6. Gestion de la clé

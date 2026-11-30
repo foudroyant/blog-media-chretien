@@ -14,6 +14,7 @@ type Props = {
 export function VideoCard({ video, featured = false, index = 0 }: Props) {
   const articleHref = `/posts/${video.articleSlug}/`;
   const landscape = video.width > video.height;
+  const portrait = video.height / video.width > 1.2;
 
   return (
     <article
@@ -32,7 +33,9 @@ export function VideoCard({ video, featured = false, index = 0 }: Props) {
             ? "min-h-[320px] lg:min-h-[520px]"
             : landscape
               ? "aspect-video"
-              : "aspect-[4/5]",
+              : portrait
+                ? "aspect-[9/16]"
+                : "aspect-[4/5]",
         )}
       >
         <LazyVideo

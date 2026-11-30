@@ -21,7 +21,7 @@ import {
   getRelatedPosts,
 } from "@/lib/api";
 import { getCategory, OFFICIAL_URL, SITE_URL } from "@/lib/constants";
-import { getVideoByArticleSlug } from "@/data/videos";
+import { getVideosByArticleSlug } from "@/data/videos";
 import markdownToHtml from "@/lib/markdown";
 import {
   breadcrumbJsonLd,
@@ -67,7 +67,7 @@ export default async function PostPage(props: Params) {
   const related = getRelatedPosts(post, 3);
   const { older, newer } = getAdjacentPosts(post.slug);
   const category = getCategory(post.categorySlug);
-  const video = getVideoByArticleSlug(post.slug);
+  const videos = getVideosByArticleSlug(post.slug);
   const url = postUrl(post.slug);
 
   const breadcrumbs = [
@@ -157,9 +157,11 @@ export default async function PostPage(props: Params) {
           </div>
         </div>
 
-        {video ? (
+        {videos.length ? (
           <div className="mx-auto max-w-5xl">
-            <VideoFeature video={video} />
+            {videos.map((video) => (
+              <VideoFeature key={video.slug} video={video} />
+            ))}
           </div>
         ) : null}
 
