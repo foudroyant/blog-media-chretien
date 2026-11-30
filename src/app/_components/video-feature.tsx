@@ -9,7 +9,7 @@ export function VideoFeature({ video }: { video: VideoItem }) {
     <section className="mt-12 overflow-hidden rounded-4xl border border-ink/10 bg-cream shadow-card">
       <div className="grid lg:grid-cols-[0.82fr_1.18fr]">
         <div
-          className={`relative min-h-[320px] overflow-hidden bg-forest lg:aspect-auto ${
+          className={`relative min-h-[320px] overflow-hidden bg-forest ${
             landscape ? "aspect-video" : "aspect-[4/5]"
           }`}
         >
