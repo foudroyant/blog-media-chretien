@@ -9,8 +9,8 @@ export function VideoFeature({ video }: { video: VideoItem }) {
     <section className="mt-12 overflow-hidden rounded-4xl border border-ink/10 bg-cream shadow-card">
       <div className="grid lg:grid-cols-[0.82fr_1.18fr]">
         <div
-          className={`relative min-h-[320px] overflow-hidden bg-forest ${
-            landscape ? "aspect-video" : "aspect-[4/5] max-h-[520px]"
+          className={`relative min-h-[320px] min-w-0 overflow-hidden bg-forest lg:aspect-auto ${
+            landscape ? "aspect-video" : "aspect-[4/5]"
           }`}
         >
           <LazyVideo
@@ -23,7 +23,7 @@ export function VideoFeature({ video }: { video: VideoItem }) {
           />
         </div>
 
-        <div className="flex flex-col justify-center p-6 sm:p-9">
+        <div className="flex min-w-0 flex-col justify-center p-6 sm:p-9">
           <p className="text-[11px] font-bold uppercase tracking-[0.22em] text-forest">
             Version vidéo · {video.durationLabel}
           </p>
