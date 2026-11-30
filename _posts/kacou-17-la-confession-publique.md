@@ -145,6 +145,36 @@ Kacou 17 cite ensuite deux dictionnaires :
 >
 > — Kacou 17, §21
 
+## Après sept mois dans le Message
+
+> Jusqu’à sept mois dans le Message, celui qui se confesse finira toujours par recevoir la prière de l’assemblée.
+>
+> — Kacou 17, §33
+
+> Mais après sept mois dans le Message, si un frère n'ayant pas de considération pour nous et pour le Message va commettre un péché de sexe, je demande qu’un à trois mois après la confession, il vienne avec la fille avant qu'on ne prie et c'est juste.
+>
+> — Kacou 17, §33
+
+> Vous dîtes : « Et si elle ne veut pas venir » ? Elle viendra ! Pourquoi ne viendra-t-elle pas ? Tant, ce Frère a été sage pour l'envoyer à l'hôtel, il sera sage pour l'amener ici.
+>
+> — Kacou 17, §34
+
+> Et si elle a accepté d'aller à l'hôtel pour être déshabillée et souillée, ce n'est pas dans un temple qu'elle refusera de venir pour être purifiée ! Il est tenu de l'amener ici pour qu'elle nous dise qu'elle n'est pas enceinte et qu'il n'y a aucun problème avant que nous ne priions pour ce Frère.
+>
+> — Kacou 17, §34
+
+> Mais s’il s’agit d’une Sœur, elle ne peut pas amener ce païen. Mais elle viendra après le temps de sanction et nous prierons pour elle si pendant ce temps de sanction, elle est restée pure.
+>
+> — Kacou 17, §35
+
+> Mais s’il s’agit d’un cas d'adultère avec un homme ou une femme mariée, le Frère ou la Sœur ira d'abord vers le conjoint de cette personne et lui demandera pardon avant de venir se confesser dans l’assemblée.
+>
+> — Kacou 17, §36
+
+> Et je vous dis que ceci est un commandement du Seigneur, une révélation de Jésus-Christ pour cette génération.
+>
+> — Kacou 17, §36
+
 ## La confession publique et l’Écriture
 
 > Moïse donna le pouvoir aux juifs de lapider mais le Seigneur Jésus-Christ nous donna le pouvoir de pardonner. Mais nous ne pouvons pardonner que si vous vous confessez devant l’assemblée, devant tout le monde. Si vous avez peur ou honte de l’assemblée, alors ne péchez pas.
