@@ -99,6 +99,20 @@ Kacou 17 cite ensuite deux dictionnaires :
 >
 > — Kacou 17, §19
 
+## Jean 8 et l’histoire d’Acan
+
+> Dans les Évangiles, dans Jean 8, une femme adultère devait être lapidée mais elle a pu atteindre le carrefour de la loi et de la grâce et là, la grâce a prévalu.
+>
+> — Kacou 17, §20
+
+> Tout le peuple lapida Acan dans Josué 7. Le péché d'Acan leur causa un préjudice parce que c’était aussi leur péché.
+>
+> — Kacou 17, §21
+
+> Et donc si un membre cache ses péchés et vient s’asseoir ici, c’est un ennemi comme Acan.
+>
+> — Kacou 17, §21
+
 ## La confession publique et l’Écriture
 
 > Moïse donna le pouvoir aux juifs de lapider mais le Seigneur Jésus-Christ nous donna le pouvoir de pardonner. Mais nous ne pouvons pardonner que si vous vous confessez devant l’assemblée, devant tout le monde. Si vous avez peur ou honte de l’assemblée, alors ne péchez pas.
