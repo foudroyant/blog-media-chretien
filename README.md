@@ -126,7 +126,7 @@ related:
 Le build génère un dossier `out/` entièrement statique. Il peut être servi par
 Vercel, Netlify, GitHub Pages ou n'importe quel hébergement de fichiers.
 
-URL de production par défaut : `https://blog-media-chretien.vercel.app`.
+URL de production par défaut : `https://www.mediachretien.com`.
 
 Pour utiliser un autre domaine, définir `NEXT_PUBLIC_SITE_URL` avant le build.
 

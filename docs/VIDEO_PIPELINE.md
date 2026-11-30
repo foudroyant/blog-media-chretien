@@ -16,7 +16,9 @@ Identique au site :
   générée, aucun glow, aucun dégradé bleu/violet.
 
 Format : **1080 × 1350 (4:5)**, 30 fps, 30 s par défaut, jusqu'à 60 s si le
-sujet l'exige.
+sujet l'exige. Une vidéo peut être produite en **1920 × 1080 (16:9)** quand le
+sujet réclame de la largeur (frise chronologique, citations longues, diffusion
+YouTube) ; le site adapte alors le cadre et passe la vidéo en `object-contain`.
 
 ## 2. Modèles OpenRouter
 
@@ -117,7 +119,7 @@ Cible : −16 à −14 LUFS, true peak ≤ −1 dBTP.
 - Textes cités mot pour mot, sans interprétation.
 - Toujours citer la prédication source (ex. « Kacou 181 »).
 - Toujours renvoyer vers :
-  - l'article Media Chrétien : `blog-media-chretien.vercel.app` ;
+  - l'article Media Chrétien : `www.mediachretien.com` ;
   - le livre du prophète Kacou Philippe, **gratuit** sur
     `philippekacou.org`.
 - Le premier frame doit déjà porter le hook (pas de frame vide au cut).
@@ -162,6 +164,8 @@ Cible : −16 à −14 LUFS, true peak ≤ −1 dBTP.
    générés automatiquement.
 4. Le lecteur est **lazy** : la poster est chargée en `loading="lazy"` et le MP4
    n'est monté qu'au clic. Aucun chargement vidéo à l'ouverture de la page.
+   Pour une vidéo 16:9, renseigner `width: 1920, height: 1080` : les cartes
+   passent en cadre 16:9 et la vidéo est affichée entière (`object-contain`).
 5. Lancer `pnpm typecheck && pnpm build`, puis pousser.
 
 ## 6. Gestion de la clé

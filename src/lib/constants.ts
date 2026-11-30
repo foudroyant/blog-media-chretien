@@ -1,5 +1,5 @@
 export const SITE_URL = (
-  process.env.NEXT_PUBLIC_SITE_URL ?? "https://blog-media-chretien.vercel.app"
+  process.env.NEXT_PUBLIC_SITE_URL ?? "https://www.mediachretien.com"
 ).replace(/\/$/, "");
 
 export const SITE_NAME = "Media Chrétien";

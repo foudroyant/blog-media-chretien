@@ -1,0 +1,96 @@
+---
+title: "Kacou 17 : la confession publique"
+seoTitle: "Kacou 17 : la confession publique — extraits et texte officiel"
+excerpt: "Le chapitre 17 du Message, prêché le dimanche 10 août 2003 à Locodjro (Abidjan), traite de la confession publique : la confession auriculaire, l’histoire de son introduction et le pouvoir de pardonner donné à l’Église."
+date: "2026-11-30T09:00:00.000Z"
+author:
+  name: Kacou Philippe
+category: Sainteté
+categorySlug: saintete
+scripture: Jean 20:23 ; Matthieu 18:18
+keywords:
+- Kacou 17
+- confession publique
+- confession auriculaire
+- Kacou Philippe
+- saint Benoît
+- concile de Latran
+- concile de Trente
+illustration: water
+featured: false
+keyPoints:
+- La confession auriculaire, c’est-à-dire la confession des péchés à un prêtre ou à un pasteur, est une institution humaine (Kacou 17, §11).
+- La confession publique fut abolie vers la fin du IIIème siècle et fut remplacée par la confession auriculaire (Kacou 17, §12).
+- Depuis les apôtres jusqu’au IVème siècle, c’était la confession publique (Kacou 17, §19).
+faq:
+- question: Qu’appelle-t-on la confession auriculaire ?
+  answer: La confession auriculaire, c’est-à-dire la confession des péchés à un prêtre ou à un pasteur, est une institution humaine (Kacou 17, §11).
+- question: Quand la confession auriculaire a-t-elle été imposée, selon Kacou 17 ?
+  answer: En l’an 1215, la confession auriculaire a été imposée au concile de Latran et rendue obligatoire (Kacou 17, §12).
+- question: Où lire le chapitre 17 en entier ?
+  answer: Le texte officiel est publié sur philippekacou.org, à l’adresse https://www.philippekacou.org/fr-fr/sermons/17.
+related:
+- tous-les-chretiens-pratiques-la-confession-publique
+- passage-de-la-loi-a-la-grace
+- celui-qui-refuse-de-vivre-selon-la-parole
+source:
+  sermon: Kacou 17
+  url: https://www.philippekacou.org/fr-fr/sermons/17
+  title: La confession publique
+  date: '2003-08-10'
+---
+
+## La confession publique
+**Kacou 17 (Kc.17)** — prêché le dimanche 10 août 2003 à Locodjro, Abidjan – Côte d’Ivoire.
+
+> Le grand combat de ce Message n’a pas consisté seulement à dévoiler le serpent, la séduction mais aussi à couronner l’œuvre de sanctification tant charnelle que spirituelle. Et nous en sommes à un élément apostolique : la confession publique.
+>
+> — Kacou 17, §1
+
+## « Une institution humaine »
+
+> Bien ! La confession auriculaire c’est-à-dire la confession des péchés à un prêtre ou à un pasteur est une institution humaine. Les apôtres depuis le temps du Seigneur Jésus-Christ ont institué la confession publique selon le pouvoir que le Seigneur Jésus-Christ Lui-même avait donné dans Jean 20 :23.
+>
+> — Kacou 17, §11
+
+> Confesser les péchés à un homme, qu'il soit prêtre ou pasteur ce n'est pas correcte. Cela vient du diable.
+>
+> — Kacou 17, §15
+
+> Dire ses péchés à un prêtre ou à un pasteur, cela ne s'appelle pas confession mais confidence. Vous avez fait des confidences à un prêtre ou pasteur pour soulager votre conscience mais ne parlez pas de confession. La confession auriculaire ou privée est un héritage catholique.
+>
+> — Kacou 17, §17
+
+## Une histoire selon l’auteur
+
+> La confession publique fut abolie vers la fin du IIIème siècle et fut remplacée par la confession auriculaire qui a été instituée par saint Benoît, fondateur de l'ordre des bénédictins mais pas avec rémission de péchés. En l’an 1215, la confession auriculaire a été imposée au concile de Latran et rendue obligatoire puis, deux ans plus tard, au concile de Trente, cela devint un dogme absolu. C'est en l’an 758 que la confession auriculaire fut introduite en Occident par l’ordre religieux d'Orient en remplacement de la confession publique.
+>
+> — Kacou 17, §12
+
+Kacou 17 cite ensuite deux dictionnaires :
+
+> Voici ce que dit le dictionnaire Littré, Tome 2, page 633 : « confession auriculaire ou privée : confession qui se fait à l'oreille du prêtre, par opposition à la confession publique qui a été d'usage dans l'Église Primitive ». Maintenant, voici ce que dit le Larousse du XXème siècle, volume 2, page 404 : « confession auriculaire ou privée : celle qui est faite en secret à un prêtre ou à un pasteur, confession publique : celle qu'on faisait autrefois devant l'église ».
+>
+> — Kacou 17, §18
+
+> Depuis les apôtres jusqu’au IVème siècle, c’était la confession publique. Puis l’église catholique romaine a mis fin à cela et a institué la confession auriculaire. Dieu ne peut pas vous écouter à moins que votre confession soit publique car c'est un commandement. Ne confondez pas faire des confidences et se confesser.
+>
+> — Kacou 17, §19
+
+## La confession publique et l’Écriture
+
+> Moïse donna le pouvoir aux juifs de lapider mais le Seigneur Jésus-Christ nous donna le pouvoir de pardonner. Mais nous ne pouvons pardonner que si vous vous confessez devant l’assemblée, devant tout le monde. Si vous avez peur ou honte de l’assemblée, alors ne péchez pas.
+>
+> — Kacou 17, §22
+
+> Nous croyons qu'après le baptême, nous formons un même corps et que le péché d'un membre est le péché de tout le corps. Et Matthieu 18 :18 dit : « En vérité, Je vous dis : Tout ce que vous lierez sur la terre sera lié dans le Ciel, et tout ce que vous délierez sur la terre sera délié dans le Ciel ». Et dans Jean 20 :23, quand le Seigneur Jésus-Christ a dit : « À quiconque vous remettrez les péchés, ils seront remis ; et à quiconque vous les retiendrez, ils seront retenus », c'est à des humains qu’Il s’adressait. Et ces humains, c’est nous, l’Église vivante.
+>
+> — Kacou 17, §23
+
+## Lire le chapitre en entier
+
+Le texte officiel de Kacou 17, avec l’audio et le PDF, est publié sur le site du Message :
+[Kacou 17 — La confession publique](https://www.philippekacou.org/fr-fr/sermons/17).
+
+Le livre gratuit du prophète Kacou Philippe est disponible sur
+[philippekacou.org](https://www.philippekacou.org).

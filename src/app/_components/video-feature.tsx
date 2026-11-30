@@ -4,10 +4,15 @@ import { LazyVideo } from "@/app/_components/lazy-video";
 import type { VideoItem } from "@/data/videos";
 
 export function VideoFeature({ video }: { video: VideoItem }) {
+  const landscape = video.width > video.height;
   return (
     <section className="mt-12 overflow-hidden rounded-4xl border border-ink/10 bg-cream shadow-card">
       <div className="grid lg:grid-cols-[0.82fr_1.18fr]">
-        <div className="relative aspect-[4/5] min-h-[320px] overflow-hidden bg-forest lg:aspect-auto">
+        <div
+          className={`relative min-h-[320px] overflow-hidden bg-forest lg:aspect-auto ${
+            landscape ? "aspect-video" : "aspect-[4/5]"
+          }`}
+        >
           <LazyVideo
             src={video.src}
             poster={video.poster}

@@ -21,6 +21,33 @@ export type VideoItem = {
 
 export const VIDEOS: VideoItem[] = [
   {
+    slug: "confession-publique-kc17",
+    title: "Kacou 17 · La confession publique",
+    seoTitle: "La confession publique — vidéo | Kacou 17",
+    description:
+      "57 secondes en 3D isométrique pour suivre la question de la confession : la confession auriculaire, les apôtres et l’histoire de son introduction. Extrait de Kacou 17, avec lien vers l’article et le livre gratuit.",
+    src: "/videos/confession-publique-kc17.mp4",
+    poster: "/videos/confession-publique-kc17-poster.jpg",
+    durationLabel: "57 s",
+    durationSeconds: 57,
+    publishedAt: "2026-11-30T09:00:00.000Z",
+    width: 1920,
+    height: 1080,
+    articleSlug: "kacou-17-la-confession-publique",
+    articleTitle: "Kacou 17 : la confession publique",
+    sourceLabel: "Kacou 17",
+    sourceUrl: "https://www.philippekacou.org/fr-fr/sermons/17",
+    officialUrl: "https://www.philippekacou.org",
+    keywords: [
+      "Kacou 17",
+      "confession publique",
+      "confession auriculaire",
+      "Kacou Philippe",
+      "Media Chrétien",
+    ],
+    featured: true,
+  },
+  {
     slug: "reveil-promis",
     title: "Le réveil promis : un réveil pour l'âme et le corps",
     seoTitle: "Le réveil promis — vidéo | Kacou 159",
@@ -127,7 +154,7 @@ export const VIDEOS: VideoItem[] = [
       "Kacou 181",
       "Media Chrétien",
     ],
-    featured: true,
+    featured: false,
   },
 ];
 
