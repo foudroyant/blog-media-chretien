@@ -32,7 +32,7 @@ export function VideoCard({ video, featured = false, index = 0 }: Props) {
           featured
             ? landscape
               ? "min-h-[320px] lg:min-h-[520px]"
-              : "aspect-[4/5] min-h-[320px] max-h-[720px]"
+              : "aspect-[4/5] min-h-[320px] max-h-[560px]"
             : landscape
               ? "aspect-video"
               : portrait

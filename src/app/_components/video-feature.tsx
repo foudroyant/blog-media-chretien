@@ -10,7 +10,7 @@ export function VideoFeature({ video }: { video: VideoItem }) {
       <div className="grid lg:grid-cols-[0.82fr_1.18fr]">
         <div
           className={`relative min-h-[320px] overflow-hidden bg-forest ${
-            landscape ? "aspect-video" : "aspect-[4/5]"
+            landscape ? "aspect-video" : "aspect-[4/5] max-h-[520px]"
           }`}
         >
           <LazyVideo
