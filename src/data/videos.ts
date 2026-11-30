@@ -21,6 +21,32 @@ export type VideoItem = {
 
 export const VIDEOS: VideoItem[] = [
   {
+    slug: "confession-publique-6",
+    title: "Kacou 17 · La confession publique — Partie 6",
+    seoTitle: "La confession publique, partie 6 — vidéo | Kacou 17",
+    description:
+      "Après sept mois dans le Message, le temps de sanction et le pardon avant la confession dans l'assemblée : la partie 6 de la confession publique en 9:16, avec les citations de Kacou 17.",
+    src: "/videos/confession-publique-6.mp4",
+    poster: "/videos/confession-publique-6-poster.jpg",
+    durationLabel: "70 s",
+    durationSeconds: 70,
+    publishedAt: "2026-11-30T22:00:00.000Z",
+    width: 1080,
+    height: 1920,
+    articleSlug: "kacou-17-la-confession-publique",
+    articleTitle: "Kacou 17 : la confession publique",
+    sourceLabel: "Kacou 17",
+    sourceUrl: "https://www.philippekacou.org/fr-fr/sermons/17",
+    officialUrl: "https://www.philippekacou.org",
+    keywords: [
+      "Kacou 17",
+      "confession publique",
+      "Kacou Philippe",
+      "Media Chrétien",
+    ],
+    featured: true,
+  },
+  {
     slug: "confession-publique-5",
     title: "Kacou 17 · La confession publique — Partie 5",
     seoTitle: "La confession publique, partie 5 — vidéo | Kacou 17",
@@ -46,7 +72,7 @@ export const VIDEOS: VideoItem[] = [
       "Kacou Philippe",
       "Media Chrétien",
     ],
-    featured: true,
+    featured: false,
   },
   {
     slug: "confession-publique-4",
