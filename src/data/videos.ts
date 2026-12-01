@@ -21,6 +21,35 @@ export type VideoItem = {
 
 export const VIDEOS: VideoItem[] = [
   {
+    slug: "epitre-epouse-christ-kc51",
+    title: "Kacou 51 · Épître à l'Épouse de Christ",
+    seoTitle: "Épître à l'Épouse de Christ — vidéo | Kacou 51",
+    description:
+      "Trois formes de prostitution, Tamar et Rahab, Juda et la dot : l'épître à l'Épouse de Christ en 9:16, avec les citations de Kacou 51.",
+    src: "/videos/kacou-51-epouse.mp4",
+    poster: "/videos/kacou-51-epouse-poster.jpg",
+    durationLabel: "56 s",
+    durationSeconds: 56,
+    publishedAt: "2026-12-01T09:00:00.000Z",
+    width: 1080,
+    height: 1920,
+    articleSlug: "kacou-51-epitre-a-l-epouse-de-christ",
+    articleTitle: "Kacou 51 : épître à l'Épouse de Christ",
+    sourceLabel: "Kacou 51",
+    sourceUrl: "https://www.philippekacou.org/fr-fr/sermons/51",
+    officialUrl: "https://www.philippekacou.org",
+    keywords: [
+      "Kacou 51",
+      "Épouse de Christ",
+      "prostitution",
+      "Tamar",
+      "dot",
+      "Kacou Philippe",
+      "Media Chrétien",
+    ],
+    featured: true,
+  },
+  {
     slug: "confession-publique-6",
     title: "Kacou 17 · La confession publique — Partie 6",
     seoTitle: "La confession publique, partie 6 — vidéo | Kacou 17",
@@ -44,7 +73,7 @@ export const VIDEOS: VideoItem[] = [
       "Kacou Philippe",
       "Media Chrétien",
     ],
-    featured: true,
+    featured: false,
   },
   {
     slug: "confession-publique-5",
