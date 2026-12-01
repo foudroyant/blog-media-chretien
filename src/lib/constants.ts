@@ -112,6 +112,7 @@ export const NAV_LINKS = [
   { href: "/", label: "Accueil" },
   { href: "/blogs/", label: "Articles" },
   { href: "/videos/", label: "Vidéos" },
+  { href: "/chatbots/", label: "Chatbots" },
   { href: "/#themes", label: "Thèmes" },
   { href: "/a-propos/", label: "À propos" },
 ];
