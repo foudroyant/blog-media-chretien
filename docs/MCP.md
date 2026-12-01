@@ -3,7 +3,7 @@
 Endpoint public **sans authentification** (lecture seule) :
 
 ```
-https://www.mediachretien.com/api/mcp
+https://www.mediachretien.com/api/mcp/
 ```
 
 Transport : Streamable HTTP (fallback SSE 2025 servi par `mcp-handler`).
