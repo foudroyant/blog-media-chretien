@@ -6,6 +6,23 @@ import { SERMONS, getSermonBySlug } from "@/data/sermons";
 const MAX_SNIPPET = 320;
 const MAX_READ = 12;
 
+function fold(s: string): { text: string; map: number[] } {
+  let text = "";
+  const map: number[] = [];
+  const chars = [...s];
+  for (let i = 0; i < chars.length; i++) {
+    const f = chars[i]
+      .normalize("NFD")
+      .replace(/[̀-ͯ]/g, "")
+      .toLowerCase();
+    for (const c of f) {
+      text += c;
+      map.push(i);
+    }
+  }
+  return { text, map };
+}
+
 function snippet(text: string, index: number, radius = 90): string {
   const start = Math.max(0, index - radius);
   const end = Math.min(text.length, index + radius);
@@ -145,7 +162,7 @@ const handler = createMcpHandler((server) => {
       const targets = slug
         ? SERMONS.filter((s) => s.slug === slug)
         : SERMONS;
-      const needle = query.toLowerCase();
+      const needle = fold(query).text;
       const hits: Array<{
         slug: string;
         number: number;
@@ -155,15 +172,17 @@ const handler = createMcpHandler((server) => {
       }> = [];
       for (const s of targets) {
         for (const p of s.paragraphs) {
-          const idx = p.text.toLowerCase().indexOf(needle);
+          const hay = fold(p.text);
+          const idx = hay.text.indexOf(needle);
           if (idx >= 0 && hits.length < 20) {
+            const origIndex = hay.map[idx] ?? 0;
             hits.push({
               slug: s.slug,
               number: s.number,
               title: s.title,
               paragraph: p.n,
               excerpt:
-                snippet(p.text, idx).slice(0, MAX_SNIPPET) +
+                snippet(p.text, origIndex).slice(0, MAX_SNIPPET) +
                 ` [texte officiel : ${s.sourceUrl}]`,
             });
           }
