@@ -21,6 +21,34 @@ export type VideoItem = {
 
 export const VIDEOS: VideoItem[] = [
   {
+    slug: "etape-actuelle-mission-kc154",
+    title: "Kacou 154 · L’étape actuelle de ma mission",
+    seoTitle: "L’étape actuelle de ma mission — vidéo | Kacou 154",
+    description:
+      "La traite des marchands du temple en décembre et le Cri de minuit : l’étape actuelle de la mission en 9:16, avec les citations de Kacou 154.",
+    src: "/videos/kacou-154-etape.mp4",
+    poster: "/videos/kacou-154-etape-poster.jpg",
+    durationLabel: "55 s",
+    durationSeconds: 55,
+    publishedAt: "2026-12-01T11:00:00.000Z",
+    width: 1080,
+    height: 1920,
+    articleSlug: "kacou-154-l-etape-actuelle-de-ma-mission",
+    articleTitle: "Kacou 154 : l’étape actuelle de ma mission",
+    sourceLabel: "Kacou 154",
+    sourceUrl: "https://www.philippekacou.org/fr-fr/sermons/154",
+    officialUrl: "https://www.philippekacou.org",
+    keywords: [
+      "Kacou 154",
+      "étape actuelle",
+      "marchands du temple",
+      "Cri de minuit",
+      "Kacou Philippe",
+      "Media Chrétien",
+    ],
+    featured: true,
+  },
+  {
     slug: "epitre-epouse-christ-kc51",
     title: "Kacou 51 · Épître à l'Épouse de Christ",
     seoTitle: "Épître à l'Épouse de Christ — vidéo | Kacou 51",
@@ -47,7 +75,7 @@ export const VIDEOS: VideoItem[] = [
       "Kacou Philippe",
       "Media Chrétien",
     ],
-    featured: true,
+    featured: false,
   },
   {
     slug: "confession-publique-6",
