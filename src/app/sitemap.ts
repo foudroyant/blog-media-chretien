@@ -53,6 +53,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
         family_friendly: "yes" as const,
       })),
     },
+    {
+      url: `${SITE_URL}/partage/`,
+      lastModified: latestDate,
+      changeFrequency: "weekly",
+      priority: 0.8,
+    },
   ];
 
   const categoryRoutes: MetadataRoute.Sitemap = categories.map((category) => {

@@ -62,6 +62,11 @@ export function SiteFooter() {
                 </Link>
               </li>
               <li>
+                <Link href="/partage/" className="transition hover:text-forest">
+                  Images à partager
+                </Link>
+              </li>
+              <li>
                 <Link href="/chatbots/" className="transition hover:text-forest">
                   ChatGPT &amp; Claude
                 </Link>
