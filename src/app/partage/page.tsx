@@ -41,8 +41,8 @@ export default function PartagePage() {
                 Extraits du livre en images
               </h1>
               <p className="mt-5 max-w-2xl text-base leading-8 text-ink-soft">
-                Chapitres 1 à 10 — {PARTAGE_IMAGES.length} images carrées,
-                prêtes à diffuser.
+                Chapitres 1 à 10 et 170 à 183 — {PARTAGE_IMAGES.length} images
+                carrées, prêtes à diffuser.
               </p>
             </div>
           </div>
